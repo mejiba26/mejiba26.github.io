@@ -1180,7 +1180,7 @@ python scripts/dev/test_portfolio_model.py</code></pre>
     const body = document.getElementById('paper-body');
     if (!box || !body) return;
 
-    const START_DATE = '2026-11-16';   // must match scripts/paper_trade.py and the spec
+    const START_DATE = '2026-11-16';   // must match scripts/paper_trade.py and docs/paper-trading-spec.md (three copies); a new date means a new spec version
     const STALE_DAYS = 6;              // weekdays only, so a long weekend plus a missed run
     const START_CASH = 100000;
     const MIN_CLOSED = 30;             // falsification: no judgment before this
