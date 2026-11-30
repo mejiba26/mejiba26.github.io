@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css?v=20261127">
+<link rel="stylesheet" href="../style.css?v=20261130">
 </head>
 <body class="memo-page">
 
@@ -334,5 +334,29 @@
   </div>
 </footer>
 
+<script>
+  // Fade in. Tags every card with .fade and adds .is-visible while it is on
+  // screen, so cards fade in on scroll. A card inside a closed view or Live
+  // Desk tab has no box, so it loses .is-visible and fades in again when
+  // opened. No IntersectionObserver means nothing is tagged, so nothing hides.
+  (function () {
+    if (!('IntersectionObserver' in window)) return;
+    const io = new IntersectionObserver(entries => {
+      let n = 0;
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.style.transitionDelay = Math.min(n++ * 70, 350) + 'ms';
+          e.target.classList.add('is-visible');
+        } else if (!e.boundingClientRect.height) {
+          e.target.classList.remove('is-visible');
+        }
+      });
+    }, { rootMargin: '0px 0px -6% 0px' });
+    document.querySelectorAll('.cred-cell, .doc-sec').forEach(el => {
+      el.classList.add('fade');
+      io.observe(el);
+    });
+  })();
+</script>
 </body>
 </html>

@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261127">
+<link rel="stylesheet" href="style.css?v=20261130">
 </head>
 <body>
 
@@ -54,8 +54,6 @@
     <a href="#memos" data-view="memos">Memos</a>
     <a href="#work" data-view="work">Models</a>
     <a href="#market" data-view="market">Live Desk</a>
-    <a href="#paper-trading" id="nav-paper" class="subtab" hidden>Paper Trading</a>
-    <a href="#vol-scorecard" id="nav-vol" class="subtab" hidden>Vol Scorecard</a>
     <!-- <a href="#notes" data-view="notes">Market Notes</a>  (turn back on with the first post) -->
     <a href="#methods" data-view="methods">Methods</a>
     <a href="#contact" data-view="contact">Contact</a>
@@ -68,18 +66,17 @@
   <section class="lede-sec wrap">
     <div class="lede-top">
       <div class="lede-text">
-        <p class="kicker">MSBA Candidate <span class="sep">/</span> Wake Forest University <span class="sep">/</span> May 2027</p>
-        <h1>Value first, then price. <span class="accent">Test the assumption before you trust the model.</span></h1>
+        <p class="kicker">Markets research portfolio</p>
+        <h1>I build the model, <span class="accent">then I try to break it.</span></h1>
         <p class="hero-sub">
-          Six years of evaluating companies from both sides, what they're worth and
-          how they trade, meets a year of licensed, client facing experience. I'm
-          Brian Mejia-Lopez, and together those experiences point toward a future
-          building a career as a markets analyst.
+          I'm Brian Mejia-Lopez. I value companies, test my own models, and publish
+          the work so anyone can check it. Looking for markets analyst and equity
+          research roles from Summer 2027.
         </p>
         <p class="lede-cta">
           <a href="resume.pdf" class="btn btn-solid" download>Download resume</a>
           <a href="#memos" class="btn">Read a memo</a>
-          <a href="https://github.com/mejiba26/mejiba26.github.io" class="btn" target="_blank" rel="noopener">Repository</a>
+          <a href="mailto:Brian_m25@yahoo.com" class="btn">Email me</a>
         </p>
       </div>
 
@@ -87,54 +84,34 @@
         <div class="hero-photo">
           <img src="headshot.jpg" alt="Brian Mejia-Lopez" width="1200" height="800">
         </div>
-        <figcaption class="hero-photo-cap">Brian Mejia-Lopez</figcaption>
       </figure>
     </div>
 
-    <dl class="cred">
-      <div class="cred-cell">
-        <dt>Credential</dt>
-        <dd>MSBA Candidate, Wake Forest, May 2027</dd>
-      </div>
-      <div class="cred-cell">
-        <dt>Trading</dt>
-        <dd>Equities and index futures since 2020, with defined risk</dd>
-      </div>
-      <div class="cred-cell">
-        <dt>Coverage</dt>
-        <dd>Defense and Aerospace, Energy, Tech</dd>
-      </div>
-      <div class="cred-cell">
-        <dt>Licensed</dt>
-        <dd>Licensed NC agent, property and casualty</dd>
-      </div>
-      <div class="cred-cell">
-        <dt>Contact</dt>
-        <dd><a href="mailto:Brian_m25@yahoo.com">Brian_m25@yahoo.com</a></dd>
-      </div>
-      <div class="cred-cell">
-        <dt>Available</dt>
-        <dd>Full time, Summer 2027</dd>
-      </div>
+    <dl class="factline">
+      <div><dt>Studying</dt><dd>MSBA, Wake Forest, May 2027</dd></div>
+      <div><dt>Previously</dt><dd>Licensed agent, State Farm</dd></div>
+      <div><dt>Based in</dt><dd>Greensboro / Winston Salem</dd></div>
+      <div><dt>Open to</dt><dd>Analyst roles, Summer 2027</dd></div>
     </dl>
 
-    <p class="purpose">
-      <b>Purpose</b> A research portfolio for markets analyst, equity research and
-      trading roles. Every Live Desk number, and the portfolio model v2 figures, is
-      written by a script in this repository and committed, so the file behind it
-      can be opened and checked.
-      <b>Disclaimer</b> Nothing here is investment advice. The paper trading and the
-      volatility scorecard are simulations. No real money and no broker connection.
-    </p>
+    <nav class="siteguide" aria-label="What's on this site">
+      <p class="guide-k">What's on this site</p>
+      <ul>
+        <li><a href="#memos"><span class="g-n">02</span><span class="g-t">Memos</span><span class="g-d">Equity research I wrote, then audited myself</span></a></li>
+        <li><a href="#work"><span class="g-n">03</span><span class="g-t">Models</span><span class="g-d">Machine learning, portfolio backtests and trading tools</span></a></li>
+        <li><a href="#market"><span class="g-n">04</span><span class="g-t">Live Desk</span><span class="g-d">Market data, updated by scheduled scripts</span></a></li>
+        <li><a href="#methods"><span class="g-n">05</span><span class="g-t">Methods</span><span class="g-d">The script behind each live number, open to check</span></a></li>
+      </ul>
+      <p class="guide-note"><b>*Disclaimer:</b> Nothing here is investment advice. The paper trading and the volatility scorecard are simulations with no real money.</p>
+    </nav>
   </section>
 
   <!-- 01 ABOUT -->
   <section id="about" class="view about wrap">
     <header class="sechd"><span class="secno">01</span><h2>About</h2></header>
-    <p class="section-lede">Who I am, how I work, and what the last six years actually taught me.</p>
 
     <div id="intro" class="about-part intro">
-      <p class="part-k">In my own words</p>
+      <p class="part-k">How I work</p>
       <!-- The 60 second video lives here when it is wanted. Uncomment this block
            and drop the written introduction below, or keep both.
       <div class="video-frame">
@@ -151,66 +128,38 @@
       </div>
       -->
       <div class="intro-body">
-        <p class="intro-lead">I am an MSBA candidate at Wake Forest with a Finance and Economics degree from UNC Greensboro, and I build investment research and quantitative models designed to hold up under scrutiny.</p>
-        <p>Since March 2020 I have traded equities and MNQ and MES index futures with my own money, a defined stop on every trade and 2 to 5% of the account at risk on each one. For a year I was a licensed North Carolina property and casualty representative, quoting and advising clients and explaining what coverage costs against what it protects.</p>
-        <p>The way I work shows up more clearly in what I got wrong than in what I got right. I valued RTX with a DCF and peer comps in 2024, then audited my own model two years later and found that my discount rate rested on a 1.22% equity risk premium and that I had subtracted total liabilities instead of net debt. My estimate fell from $175 to $128 per share, and the rebuild is published with all nine changes listed. I backtested a moving average crossover and found it lost to buy and hold on AAPL in the backtest, 31.4% against 56.9%, so I wrote that down too. I backtested five allocation strategies from 2008 to 2026, and the plain 60/40 did best after costs, though the gaps were not statistically reliable. A pre registered rerun with 13 strategies found none that reliably beat it either.</p>
-        <p>That is the habit I want to bring to a desk. Value first, then price, and test the assumption before trusting the model. I am looking for full time markets analyst and equity research work starting Summer 2027, and I work in English and Spanish.</p>
+        <p class="intro-lead">I studied Finance and Economics at UNC Greensboro and work in English and Spanish. Three habits run through everything on this site.</p>
+        <ol class="habits">
+          <li><b>Audit my own work.</b> I rebuilt my 2024 RTX valuation and found a 1.22% equity risk premium and a debt error. The estimate fell from $175 to $128 per share, and all nine changes are published.</li>
+          <li><b>Publish what loses.</b> A moving average crossover lost to buy and hold on AAPL in my backtest, 31.4% against 56.9%. It stays on the site.</li>
+          <li><b>Test before trusting.</b> Across five allocation strategies from 2008 to 2026, the plain 60/40 did best after costs, but the gaps were not statistically reliable. A pre registered rerun with 13 strategies found none that reliably beat it.</li>
+        </ol>
       </div>
     </div>
 
     <div id="bridge" class="about-part bridge">
       <p class="part-k">The Bridge</p>
-      <p class="part-lede">Three jobs that look unrelated on a resume. Each one drilled something this work needs, and every row points at where that shows up on this site, so none of it has to be taken on trust.</p>
+      <p class="part-lede">Two jobs that look unrelated on a resume, and where each one shows up here.</p>
 
-      <div class="bridge-table">
-        <div class="bridge-head" aria-hidden="true">
-          <span>The role</span>
-          <span>What it drilled</span>
-          <span>Where it shows up here</span>
-        </div>
-
-        <article class="bridge-row">
-          <div class="bridge-role">
-            <p class="br-title">Independent trader, equities and index futures</p>
-            <p class="br-when">March 2020 to present</p>
-            <p class="br-what">Equities and MNQ and MES index futures, my own money, a defined stop on every trade and 2 to 5% of the account at risk.</p>
+      <div class="bridge-cards">
+        <article class="bridge-card">
+          <h3 class="bc-skill">Explain the trade off plainly</h3>
+          <p class="bc-where">State Farm<br>Jul 2025 to Jul 2026</p>
+          <p class="bc-what">Licensed NC property and casualty agent, quoting and advising clients.</p>
+          <div class="bc-proof">
+            <p class="bc-k">On this site</p>
+            <p>The RTX memo is written the same way I advised clients: the plain answer first, then the case against and what would change my mind.</p>
+            <p class="br-links"><a href="#memos">RTX memo</a></p>
           </div>
-          <div class="bridge-skill">
-            <p>Sizing a position and setting the stop before taking the trade, not after.</p>
-          </div>
-          <div class="bridge-proof">
-            <p>The paper trading simulation is pre registered. Its rules were locked in a commit before its first trade could happen, planned risk is shown next to the realized worst loss, and the ledger is append only.</p>
+        </article>
+        <article class="bridge-card">
+          <h3 class="bc-skill">Set the risk before the decision</h3>
+          <p class="bc-where">Own account<br>Mar 2020 to present</p>
+          <p class="bc-what">A defined stop and 2 to 5% at risk on every trade. Mostly, lessons in what not to do.</p>
+          <div class="bc-proof">
+            <p class="bc-k">On this site</p>
+            <p>The paper trading rules were locked before its first trade.</p>
             <p class="br-links"><a href="#market">Live Desk</a><a href="#futures">Trading and Python tools</a></p>
-          </div>
-        </article>
-
-        <article class="bridge-row">
-          <div class="bridge-role">
-            <p class="br-title">Client services representative, State Farm</p>
-            <p class="br-when">July 2025 to July 2026</p>
-            <p class="br-what">Quoted and advised clients after earning my NC property and casualty license, working inside State Farm and North Carolina regulation alongside a five person team.</p>
-          </div>
-          <div class="bridge-skill">
-            <p>Explaining what something costs against what it protects, to someone who did not ask for jargon, and owning the recommendation afterwards.</p>
-          </div>
-          <div class="bridge-proof">
-            <p>Every card here states what it does not know. The volatility scorecard grades its own forecasts and publishes whether its bands really hold 80% of the time, and the RTX memo ends on the case against rather than the case for.</p>
-            <p class="br-links"><a href="#memos">RTX memo</a><a href="#market">Live Desk</a></p>
-          </div>
-        </article>
-
-        <article class="bridge-row">
-          <div class="bridge-role">
-            <p class="br-title">Service assistant, Ruth's Chris Steak House</p>
-            <p class="br-when">October 2023 to February 2025</p>
-            <p class="br-what">Coordinated ticket timing between kitchen and front of house for 250+ guests a shift, up to 900 at peak, and trained new runners.</p>
-          </div>
-          <div class="bridge-skill">
-            <p>Holding a process together when the volume spikes, and handing it to someone else in steps they can actually follow.</p>
-          </div>
-          <div class="bridge-proof">
-            <p>Methods lists every script behind every number on this site, each linked to the exact file, with a clone and run block so a stranger can reproduce the numbers rather than believe them.</p>
-            <p class="br-links"><a href="#methods">Methods</a></p>
           </div>
         </article>
       </div>
@@ -218,19 +167,14 @@
 
     <div id="resume" class="about-part resume">
       <p class="part-k">Resume</p>
-      <p class="part-lede">Updated October 2026. Full detail on request. The short version lives below.</p>
-
+      
       <div class="resume-card">
         <div class="resume-card-text">
-          <p><strong>Brian Mejia-Lopez</strong></p>
-          <p>Finance and Economics graduate pursuing an MSBA at Wake Forest University, building a career as a markets analyst.</p>
+          <p><strong>Resume</strong>, updated October 2026.</p>
         </div>
         <a class="btn btn-solid" href="resume.pdf" download>Download PDF</a>
       </div>
 
-      <div class="resume-preview">
-        <iframe src="resume.pdf" title="Brian Mejia-Lopez Resume" loading="lazy" width="100%" height="600px" style="border:0;"></iframe>
-      </div>
     </div>
   </section>
 
@@ -403,52 +347,52 @@
     <!-- Desk index: what each feed is, how often it runs and where it comes from.
          Static on purpose. The live numbers live in the cards below, which are the
          only things on this page allowed to print a figure. -->
-    <ul class="feedindex">
-      <li>
+    <ul class="feedindex" role="tablist" aria-label="Live Desk parts">
+      <li data-desk-tab="fed">
         <p class="fi-k">Fed policy</p>
         <p class="fi-v">Weekly</p>
         <p class="fi-n">FRED series DFEDTARU and DFEDTARL</p>
       </li>
-      <li>
+      <li data-desk-tab="sector">
         <p class="fi-k">Sector rotation</p>
         <p class="fi-v">Weekdays</p>
         <p class="fi-n">SPDR sector ETFs, trailing three months</p>
       </li>
-      <li>
+      <li data-desk-tab="spot">
         <p class="fi-k">Monthly spotlight</p>
         <p class="fi-v">Weekdays</p>
         <p class="fi-n">Fixed rule over large caps and sector ETFs</p>
       </li>
-      <li>
+      <li data-desk-tab="energy">
         <p class="fi-k">Energy market</p>
         <p class="fi-v">Wednesdays</p>
         <p class="fi-n">EIA Weekly Petroleum Status Report</p>
       </li>
-      <li>
+      <li data-desk-tab="paper">
         <p class="fi-k">Paper trading</p>
         <p class="fi-v">Weekdays</p>
         <p class="fi-n">Started Nov 16, 2026. Rules locked in commit e22e6cb</p>
       </li>
-      <li>
+      <li data-desk-tab="vol">
         <p class="fi-k">Vol scorecard</p>
         <p class="fi-v">Weekdays</p>
         <p class="fi-n">Started Nov 23, 2026. Models locked on merge of the spec</p>
       </li>
     </ul>
 
-    <p class="asof" id="market-asof" hidden>Policy rate as of <span id="market-asof-date"></span></p>
+    <p class="asof" id="market-asof" data-desk="fed" hidden>Policy rate as of <span id="market-asof-date"></span></p>
 
     <div class="ticker-row reveal">
       <!-- Starts hidden and is only revealed by the market script at the bottom
            of this file once data/market.json (rebuilt weekly by
            .github/workflows/update-market.yml) is present, well formed and
            fresh. A missing or stale feed hides the whole item. -->
-      <div class="ticker-item" id="fed-item" hidden>
+      <div class="ticker-item" id="fed-item" data-desk="fed" hidden>
         <p class="ticker-label">Trend</p>
         <p class="ticker-text">Fed rate policy &amp; equity valuations</p>
         <p class="ticker-note"><span id="fed-live"></span> Rate changes flow straight into the discount rate in every DCF I build. A higher rate, all else equal, lowers what a company is worth before the stock even moves.</p>
       </div>
-      <div class="ticker-item">
+      <div class="ticker-item" data-desk="sector">
         <p class="ticker-label">Trend</p>
         <p class="ticker-text">Sector rotation</p>
         <p class="ticker-note">Which S&amp;P 500 sectors are leading and lagging over the last three months, pulled from the SPDR sector ETFs and refreshed every weekday.</p>
@@ -465,7 +409,7 @@
          .github/workflows/update-spotlight.yml. The picks come from a fixed rule
          (see scripts/update_spotlight.py), not from judgment. Starts hidden and
          is only revealed once the file is present, complete and fresh. -->
-    <div id="spot-live" class="energy spot reveal" hidden>
+    <div id="spot-live" class="energy spot reveal" data-desk="spot" hidden>
       <div class="energy-top">
         <p class="ticker-label">Monthly spotlight</p>
         <p class="energy-asof">Prices as of <span id="spot-asof"></span></p>
@@ -484,7 +428,7 @@
          .github/workflows/update-energy.yml. Starts hidden on purpose and is
          only revealed once that file is present, complete and fresh, so a
          missing or stale feed shows nothing rather than a blank card. -->
-    <div id="energy-live" class="energy reveal" hidden>
+    <div id="energy-live" class="energy reveal" data-desk="energy" hidden>
       <div class="energy-top">
         <p class="ticker-label">Energy market</p>
         <p class="energy-asof">Week ending <span id="energy-asof"></span></p>
@@ -499,7 +443,7 @@
          Starts hidden, together with its nav link, and is only revealed when
          every file parses, every figure is a real number, the data is recent
          and today is on or after START_DATE. Anything else shows nothing. -->
-    <section id="paper-trading" class="paper deskpart" hidden>
+    <section id="paper-trading" class="paper deskpart" data-desk="paper" hidden>
       <p class="eyebrow">Live simulation</p>
       <h2>Paper trading, aerospace and defense and oil</h2>
       <p class="paper-meta">Started <span id="paper-start"></span> · <span class="paper-asof">As of <span id="paper-asof"></span></span></p>
@@ -546,7 +490,7 @@
          Starts hidden, together with its nav link, and is only revealed when the
          file parses, every figure is a real number, the data is recent and today
          is on or after START_DATE. Anything else shows nothing. -->
-    <section id="vol-scorecard" class="paper vol deskpart" hidden>
+    <section id="vol-scorecard" class="paper vol deskpart" data-desk="vol" hidden>
       <p class="eyebrow">Forecast evaluation</p>
       <h2>Volatility forecast scorecard</h2>
       <p class="paper-meta">Started <span id="vol-start"></span> · <span class="paper-asof">As of <span id="vol-asof"></span></span></p>
@@ -767,6 +711,10 @@ python scripts/dev/test_portfolio_model.py</code></pre>
     const bar = document.getElementById('viewbar');
     const tabs = bar ? Array.prototype.slice.call(bar.querySelectorAll('a[data-view]')) : [];
     document.documentElement.classList.add('js-views');
+    const deskTabs = Array.prototype.slice.call(document.querySelectorAll('[data-desk-tab]'));
+    const deskParts = Array.prototype.slice.call(document.querySelectorAll('[data-desk]'));
+    let deskKey, deskWant = null; // the tab asked for; null lands on the first one with data
+    function deskHas(k) { return deskParts.some(p => p.dataset.desk === k && !p.hidden); }
 
     function show(id, scrollTo) {
       let found = null;
@@ -776,6 +724,8 @@ python scripts/dev/test_portfolio_model.py</code></pre>
         if (on) found = v;
       });
       if (!found) return false;
+      // The credentials block above the views shows with About only.
+      document.documentElement.classList.toggle('on-about', id === 'about');
       tabs.forEach(a => {
         if (a.dataset.view === id) a.setAttribute('aria-current', 'page');
         else a.removeAttribute('aria-current');
@@ -801,6 +751,8 @@ python scripts/dev/test_portfolio_model.py</code></pre>
       if (!target) return false;
       const v = viewOf(target);
       if (!v || v.hidden) return false;
+      const part = target.closest ? target.closest('[data-desk]') : null;
+      if (part) { deskWant = part.dataset.desk; deskSet(deskWant); }
       return show(v.id, scroll ? target : null);
     }
 
@@ -830,22 +782,65 @@ python scripts/dev/test_portfolio_model.py</code></pre>
       folded = [];
     });
 
+    // Live Desk tabs. The feed index doubles as a tab row: one part on screen
+    // at a time. A tab is only live while its part has data (the card scripts
+    // toggle `hidden`), so the observer re-checks whenever one of them does.
+    // The hiding rule is screen only, so printing still shows every part.
+    function deskSet(k) {
+      if (!deskHas(k)) {
+        const t = deskTabs.find(t => deskHas(t.dataset.deskTab));
+        k = t ? t.dataset.deskTab : null;
+      }
+      const changed = k !== deskKey;
+      deskKey = k;
+      deskParts.forEach(p => p.classList.toggle('desk-off', p.dataset.desk !== k));
+      deskTabs.forEach(t => {
+        const has = deskHas(t.dataset.deskTab);
+        t.setAttribute('aria-selected', t.dataset.deskTab === k ? 'true' : 'false');
+        t.setAttribute('aria-disabled', has ? 'false' : 'true');
+        t.tabIndex = has ? 0 : -1;
+      });
+      if (changed) window.dispatchEvent(new Event('resize'));
+    }
+    deskTabs.forEach(t => {
+      t.setAttribute('role', 'tab');
+      t.addEventListener('click', () => { deskWant = t.dataset.deskTab; deskSet(deskWant); });
+      t.addEventListener('keydown', e => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); deskWant = t.dataset.deskTab; deskSet(deskWant); }
+      });
+    });
+    const deskWatch = new MutationObserver(() => deskSet(deskWant));
+    deskParts.forEach(p => deskWatch.observe(p, { attributes: true, attributeFilter: ['hidden'] }));
+    deskSet(null);
+
     // Land on the first view unless the address bar asks for another one.
     if (!open(location.hash, true)) show(views[0].id, null);
   })();
 </script>
 
 <script>
-  const revealEls = document.querySelectorAll('.reveal');
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('is-visible');
-        observer.unobserve(entry.target);
-      }
+  // Fade in. Tags every card with .fade and adds .is-visible while it is on
+  // screen, so cards fade in on scroll. A card inside a closed view or Live
+  // Desk tab has no box, so it loses .is-visible and fades in again when
+  // opened. No IntersectionObserver means nothing is tagged, so nothing hides.
+  (function () {
+    if (!('IntersectionObserver' in window)) return;
+    const io = new IntersectionObserver(entries => {
+      let n = 0;
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.style.transitionDelay = Math.min(n++ * 70, 350) + 'ms';
+          e.target.classList.add('is-visible');
+        } else if (!e.boundingClientRect.height) {
+          e.target.classList.remove('is-visible');
+        }
+      });
+    }, { rootMargin: '0px 0px -6% 0px' });
+    document.querySelectorAll('.factline, .intro-body, .bridge-card, .resume-card, .memo, .model, .feedindex li, .ticker-item, .energy, .deskpart > *, .methodlist > li, .runbox, .contact-links, .note-post').forEach(el => {
+      el.classList.add('fade');
+      io.observe(el);
     });
-  }, { threshold: 0.15 });
-  revealEls.forEach(el => observer.observe(el));
+  })();
 </script>
 
 <script>
@@ -1162,10 +1157,6 @@ python scripts/dev/test_portfolio_model.py</code></pre>
         document.getElementById('energy-asof').textContent =
           asOf.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
         box.hidden = false;
-        // The reveal observer ran at load, when this card was still hidden and
-        // had no box to intersect, so it never got is-visible. Without this the
-        // card unhides at opacity 0 and stays invisible.
-        box.classList.add('is-visible');
       })
       .catch(() => { box.hidden = true; });
   })();
