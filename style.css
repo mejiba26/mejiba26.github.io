@@ -92,11 +92,18 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   * { animation: none !important; transition: none !important; }
 }
 
-/* Content appears at once. The .reveal class and the observer that sets
-   .is-visible are still in index.html, because one of the card scripts adds
-   .is-visible itself and its comment refers to it, but neither one moves
-   anything now: nothing fades or slides in on scroll. */
-.reveal, .reveal.is-visible { opacity: 1; transform: none; transition: none; }
+/* Cards fade in. The script at the bottom of each page tags them .fade and
+   adds .is-visible while they are on screen. Screen only and motion safe, so
+   print and reduced motion always show everything at once. .reveal is an
+   old hook kept in the markup; it does nothing now. */
+@media screen and (prefers-reduced-motion: no-preference) {
+  .fade {
+    opacity: 0;
+    transform: translateY(12px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+  }
+  .fade.is-visible { opacity: 1; transform: none; }
+}
 
 /* ============================================
    MASTHEAD AND SECTION NAV
@@ -190,8 +197,17 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
    script at the bottom of index.html has added .js-views, so with
    JavaScript off every section stays visible and reachable.
    ============================================ */
+/* No stranded words: headings split evenly, paragraphs avoid a lone last word. */
+h1, h2, h3 { text-wrap: balance; }
+p, dd, li { text-wrap: pretty; }
+
 .js-views main > .view { display: none; }
 .js-views main > .view.is-open { display: block; }
+/* The credentials block shows with About only; screen only, so print keeps it. */
+@media screen {
+  .js-views:not(.on-about) .lede-sec { display: none; }
+  .js-views:not(.on-about) main { padding-top: 40px; }
+}
 
 /* ============================================
    SHARED SECTION FURNITURE
@@ -303,7 +319,143 @@ h2 {
 
 /* ============================================
    CREDENTIALS GRID AND PURPOSE LINE
+   The landing page uses the one line .factline; the .cred grid is still
+   used by the memo pages.
    ============================================ */
+.factline {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin: 6px 0 20px;
+  background: var(--navy);
+  border-bottom: 2px solid var(--brass);
+}
+.factline > div { padding: 16px 20px 17px; border-left: 1px solid var(--line-on-navy); }
+.factline > div:first-child { border-left: none; }
+.factline dt {
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--brass-light);
+  margin: 0 0 6px;
+}
+.factline dd { margin: 0; font-size: 1rem; font-weight: 500; line-height: 1.4; color: var(--paper); }
+@media (max-width: 1100px) {
+  .factline { grid-template-columns: repeat(2, 1fr); }
+  .factline > div:nth-child(odd) { border-left: none; }
+  .factline > div:nth-child(-n + 2) { border-bottom: 1px solid var(--line-on-navy); }
+}
+@media (max-width: 640px) {
+  .factline { grid-template-columns: 1fr; }
+  .factline > div { border-left: none; border-bottom: 1px solid var(--line-on-navy); padding: 13px 16px; }
+  .factline > div:last-child { border-bottom: none; }
+}
+
+/* "What's on this site": one linked line per view, under the fact panel. */
+.siteguide { margin: 30px 0 0; }
+.guide-k {
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--brass);
+  margin: 0 0 10px;
+}
+.siteguide ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+}
+.siteguide a {
+  display: block;
+  height: 100%;
+  padding: 16px 20px 18px;
+  border: 1px solid var(--navy);
+  text-decoration: none;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+.g-n {
+  display: block;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  color: var(--brass);
+  margin: 0 0 4px;
+}
+.g-t {
+  display: block;
+  font-family: var(--display);
+  font-size: 1.45rem;
+  line-height: 1.15;
+  color: var(--navy);
+  margin: 0 0 8px;
+}
+.g-t::after { content: " \2192"; color: var(--brass); }
+.g-d { display: block; font-size: 0.92rem; line-height: 1.45; color: var(--ink); text-wrap: pretty; }
+.siteguide a:hover, .siteguide a:focus-visible { background: var(--navy); outline: none; }
+.siteguide a:hover .g-t, .siteguide a:focus-visible .g-t,
+.siteguide a:hover .g-d, .siteguide a:focus-visible .g-d { color: var(--paper); }
+.siteguide a:hover .g-n, .siteguide a:focus-visible .g-n,
+.siteguide a:hover .g-t::after, .siteguide a:focus-visible .g-t::after { color: var(--brass-light); }
+.guide-note { font-size: 0.8rem; color: var(--ink-70); margin: 12px 0 0; }
+.guide-note b { font-weight: 600; color: var(--navy); }
+@media (max-width: 900px) { .siteguide ul { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { .siteguide ul { grid-template-columns: 1fr; gap: 10px; } }
+/* "How I work": three numbered habits in the About view. */
+.habits { list-style: none; counter-reset: habit; margin: 18px 0 0; padding: 0; }
+.habits li {
+  counter-increment: habit;
+  position: relative;
+  padding: 14px 0 14px 48px;
+  border-top: 1px solid var(--line);
+  color: var(--ink);
+  line-height: 1.6;
+}
+.habits li::before {
+  content: "0" counter(habit);
+  position: absolute;
+  left: 0;
+  top: 15px;
+  font-family: var(--mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  color: var(--brass);
+}
+.habits b { color: var(--navy); }
+
+/* The Bridge: skill first cards, same navy outline as the site guide. */
+.bridge-cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 14px; }
+.bridge-card {
+  display: flex;
+  flex-direction: column;
+  padding: 20px 22px 18px;
+  border: 1px solid var(--navy);
+}
+.bc-skill { font-family: var(--display); font-size: 1.35rem; line-height: 1.2; color: var(--navy); margin: 0 0 10px; }
+.bc-where {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--brass);
+  margin: 0 0 8px;
+}
+.bc-what { font-size: 0.94rem; line-height: 1.55; color: var(--ink); margin: 0 0 16px; }
+.bc-proof { margin-top: auto; padding-top: 12px; border-top: 1px solid var(--line); }
+.bc-proof p { font-size: 0.9rem; line-height: 1.5; color: var(--ink-70); margin: 0 0 8px; }
+.bc-proof .bc-k {
+  font-family: var(--mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--navy);
+  margin: 0 0 6px;
+}
+@media (max-width: 900px) { .bridge-cards { grid-template-columns: 1fr; } }
+
 .cred {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -635,6 +787,27 @@ h2 {
   line-height: 1.1;
 }
 .fi-n { font-size: 0.74rem; line-height: 1.45; color: var(--ink-55); margin: 0; }
+
+/* The feed index doubles as the Live Desk tab row (script at the bottom of
+   index.html). Screen only, so print still shows every part. */
+@media screen {
+  .js-views [data-desk].desk-off { display: none !important; }
+  .js-views .ticker-row { grid-template-columns: 1fr; }
+  .js-views .feedindex li[role="tab"] {
+    cursor: pointer;
+    padding-left: 16px !important; /* the selected tint needs room on every tab, not only inner ones */
+    box-shadow: inset 0 -3px 0 transparent;
+    transition: background 0.15s ease, box-shadow 0.15s ease;
+  }
+  .js-views .feedindex li[role="tab"]:hover { box-shadow: inset 0 -3px 0 var(--brass); }
+  .js-views .feedindex li[aria-selected="true"] {
+    background: var(--card);
+    box-shadow: inset 0 -3px 0 var(--brass);
+  }
+  .js-views .feedindex li[aria-selected="true"] .fi-k { color: var(--navy); font-weight: 500; }
+  .js-views .feedindex li[aria-disabled="true"] { cursor: default; opacity: 0.45; box-shadow: none; }
+  .js-views .feedindex li[role="tab"]:focus-visible { outline: 2px solid var(--brass); outline-offset: -2px; }
+}
 
 .asof {
   font-family: var(--mono);
@@ -1763,3 +1936,35 @@ h2 {
 @media print {
   .pf-scroll { overflow: visible; }
 }
+
+/* ============================================
+   ABOUT PAGE SPACING (2026-11-30)
+   More room between and inside the About blocks. Kept last so it wins
+   over the earlier rules; clamp() shrinks the gaps on phones.
+   ============================================ */
+@media screen {
+  .lede-top { margin-bottom: clamp(32px, 4vw, 48px); }
+  .factline { margin: 0; }
+  .siteguide { margin-top: clamp(44px, 6vw, 72px); }
+  .guide-k { margin-bottom: 14px; }
+  .siteguide ul { gap: clamp(14px, 1.8vw, 22px); }
+  .siteguide a { padding: 22px 24px 24px; }
+  .guide-note { margin-top: 16px; }
+  .lede-sec { padding-bottom: clamp(64px, 9vw, 112px); }
+  .about .sechd { margin-bottom: clamp(28px, 3.5vw, 44px); }
+  .about-part { margin-bottom: clamp(56px, 8vw, 96px); }
+  .about-part:last-child { margin-bottom: 0; }
+  .part-k { margin-bottom: 18px; }
+  .part-lede { margin-bottom: 28px; }
+  .habits { margin-top: 26px; }
+  .habits li { padding-top: 22px; padding-bottom: 22px; }
+  .habits li::before { top: 23px; }
+  .bridge-cards { gap: clamp(16px, 2vw, 24px); margin-top: 0; }
+  .bridge-card { padding: 26px 26px 24px; }
+  .bc-skill { margin-bottom: 14px; }
+  .bc-where { margin-bottom: 12px; line-height: 1.6; }
+  .bc-what { margin-bottom: 22px; }
+  .bc-proof { padding-top: 16px; }
+}
+
+.bc-what, .bc-proof p { text-wrap: balance; }

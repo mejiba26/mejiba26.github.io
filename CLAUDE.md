@@ -40,11 +40,13 @@ One landing page plus a separate page for each long write up. Nothing else.
 `index.html`, in order:
 
 1. Masthead and a bar organized by **type of work**: About, Memos, Models,
-   Live Desk, Methods, Contact. The paper trading and volatility links sit
-   in the same bar and stay hidden until their data exists.
-2. Credentials first, and always on screen: the kicker, the headline, the
-   headshot, the credentials grid (which carries the visible contact
-   address), and a purpose and disclaimer line.
+   Live Desk, Methods, Contact. Paper trading and the vol scorecard are not
+   in this bar: they are tabs inside Live Desk (see below).
+2. Credentials first, on screen with the About view only (Brian's call,
+   2026-11-30; the view script toggles `.on-about` on `<html>`): the kicker, the headline, the
+   headshot, the buttons (one is an Email me link), the one line
+   `.factline` of facts (it replaced the credentials grid on 2026-11-30;
+   the memo pages still use `.cred`), and a purpose and disclaimer line.
 3. `#about` — the front door, and the first view the site lands on. Holds
    `#intro` (a written introduction; the 60 second video is kept as a
    commented out block inside it, ready to switch back on), `#bridge` and
@@ -59,7 +61,9 @@ One landing page plus a separate page for each long write up. Nothing else.
 8. `#notes` — Market Notes, still hidden until the first post.
 9. `#contact`.
 
-The Bridge is one row per job: the role, what it drilled, and the thing on
+The Bridge is one card per job (State Farm and own account; Ruth's Chris
+was removed at Brian's request on 2026-11-30): the skill first, then the
+role, and the thing on
 this site that shows it, with a link. Keep it that way. It is the only part
 of the page that could drift into unevidenced claims about Brian, so every
 row has to point at something a reader can open. The copy in `#about` is
@@ -76,7 +80,7 @@ pages link `../style.css` and print to a clean PDF without further work.
 Sections 3 to 9 above are **views**: each carries `class="view"` and only one
 is on screen at a time. The bar at the top switches between them, so the site
 reads as a page rather than one long scroll. The credentials block above them
-never moves.
+shows only while About is open.
 
 How it works, and what to keep working:
 
@@ -96,15 +100,24 @@ How it works, and what to keep working:
   puts them back afterwards. A print rule cannot reach inside a closed
   `<details>`, so the JavaScript has to do it.
 
+Inside Live Desk the feed index (`.feedindex`) is a tab row: each `li` has
+`data-desk-tab`, each part it controls has a matching `data-desk`, and only
+one part is on screen. A tab greys out while its part is `hidden` (no data).
+The hiding rule is `@media screen` only, so print shows every part. A link
+to anything inside a part opens that part's tab.
+
 Long reference prose inside the two locked sections is folded into
 `<details class="paper-block paper-fold">` so the Live Desk opens short.
 **Never fold anything that carries an "as of" date, a disclaimer or a live
 figure.** Those stay in the open.
 
-Nothing fades or slides in on scroll. `.reveal` and the observer that sets
-`.is-visible` are still in `index.html`, because one of the card scripts adds
-`.is-visible` itself and refers to it in a comment, but the stylesheet
-neutralises both. Content appears at once.
+Cards fade in (Brian's call, 2026-11-30). A small script at the bottom of
+`index.html` and of each memo page tags every card with `.fade` from one
+selector list and adds `.is-visible` while it is on screen; a card in a
+closed view or tab loses it and fades again when opened. The fade is screen
+only and off under reduced motion, so print never hides anything. Add a new
+card type to the selector list in that script. `.reveal` in the markup is a
+dead hook.
 
 Rules that go with this structure:
 
