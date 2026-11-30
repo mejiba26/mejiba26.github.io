@@ -39,7 +39,14 @@ One landing page plus a separate page for each long write up. Nothing else.
 
 `index.html`, in order:
 
-1. Masthead and a bar organized by **type of work**: About, Memos, Models,
+1. The navy masthead, sticky, with the section tabs inside it
+   (`nav.mastnav#viewbar`, since 2026-12-01; the memo pages use the same
+   masthead). Under the fact panel, "Featured work" is a key figures row,
+   one real result each (ECG 2nd place, RTX range, 60/40, Live Desk
+   feeds); every figure must match the card it links to. Behind the top
+   block, through Featured work, sits a washed out photo
+   (`img/bg-trading.jpg`, Nicholas Cappello on Unsplash) switched on by
+   `class="bg-photo bg-trading"` on `<html>`; screen only. Tabs by **type of work**: About, Memos, Models,
    Live Desk, Methods, Contact. Paper trading and the vol scorecard are not
    in this bar: they are tabs inside Live Desk (see below).
 2. Credentials first, on screen with the About view only (Brian's call,
