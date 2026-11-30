@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="bg-photo bg-trading">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261130">
+<link rel="stylesheet" href="style.css?v=20261201">
 </head>
 <body>
 
@@ -40,16 +40,7 @@
 <header class="mast">
   <div class="wrap mast-in">
     <p class="mast-name">Brian Mejia-Lopez</p>
-    <p class="mast-tag">Markets research <span class="sep">/</span> Greensboro and Winston Salem, NC</p>
-  </div>
-</header>
-
-<!-- SECTION NAV, organized by type of work. With JavaScript on, these switch
-     between the views below so the page reads as a page instead of one long
-     scroll. With JavaScript off they stay plain anchor links and every view
-     stays on screen, so nothing is ever unreachable. -->
-<nav class="deskbar" id="viewbar" aria-label="Sections">
-  <div class="wrap deskbar-in">
+    <nav class="mastnav" id="viewbar" aria-label="Sections">
     <a href="#about" data-view="about">About</a>
     <a href="#memos" data-view="memos">Memos</a>
     <a href="#work" data-view="work">Models</a>
@@ -57,8 +48,15 @@
     <!-- <a href="#notes" data-view="notes">Market Notes</a>  (turn back on with the first post) -->
     <a href="#methods" data-view="methods">Methods</a>
     <a href="#contact" data-view="contact">Contact</a>
+    </nav>
   </div>
-</nav>
+</header>
+
+<!-- SECTION NAV, organized by type of work. With JavaScript on, these switch
+     between the views below so the page reads as a page instead of one long
+     scroll. With JavaScript off they stay plain anchor links and every view
+     stays on screen, so nothing is ever unreachable. -->
+
 
 <main id="main">
 
@@ -69,9 +67,8 @@
         <p class="kicker">Markets research portfolio</p>
         <h1>I build the model, <span class="accent">then I try to break it.</span></h1>
         <p class="hero-sub">
-          I'm Brian Mejia-Lopez. I value companies, test my own models, and publish
-          the work so anyone can check it. Looking for markets analyst and equity
-          research roles from Summer 2027.
+          I'm Brian Mejia-Lopez. I value companies and build models in Python,
+          then publish every file so you can check the numbers yourself.
         </p>
         <p class="lede-cta">
           <a href="resume.pdf" class="btn btn-solid" download>Download resume</a>
@@ -94,16 +91,16 @@
       <div><dt>Open to</dt><dd>Analyst roles, Summer 2027</dd></div>
     </dl>
 
-    <nav class="siteguide" aria-label="What's on this site">
-      <p class="guide-k">What's on this site</p>
+    <div class="siteguide">
+      <p class="guide-k">Featured work</p>
       <ul>
-        <li><a href="#memos"><span class="g-n">02</span><span class="g-t">Memos</span><span class="g-d">Equity research I wrote, then audited myself</span></a></li>
-        <li><a href="#work"><span class="g-n">03</span><span class="g-t">Models</span><span class="g-d">Machine learning, portfolio backtests and trading tools</span></a></li>
-        <li><a href="#market"><span class="g-n">04</span><span class="g-t">Live Desk</span><span class="g-d">Market data, updated by scheduled scripts</span></a></li>
-        <li><a href="#methods"><span class="g-n">05</span><span class="g-t">Methods</span><span class="g-d">The script behind each live number, open to check</span></a></li>
+        <li><a href="#ecg"><span class="g-s">2nd place</span><span class="g-d">ECG patient matching model, Wake Forest Build&#8209;A&#8209;Thon</span><span class="g-t">See the model</span></a></li>
+        <li><a href="#rtx"><span class="g-s">$125 to $133</span><span class="g-d">RTX fair value range per share, from my equity memo</span><span class="g-t">Read the memo</span></a></li>
+        <li><a href="#portfolio"><span class="g-s">8.4% a yr</span><span class="g-d">A plain 60/40 after costs, Mar 2008 to Aug 2026 backtest</span><span class="g-t">See the backtest</span></a></li>
+        <li><a href="#market"><span class="g-s">6 feeds</span><span class="g-d">Live market data, updated by scheduled scripts</span><span class="g-t">Open the desk</span></a></li>
       </ul>
       <p class="guide-note"><b>*Disclaimer:</b> Nothing here is investment advice. The paper trading and the volatility scorecard are simulations with no real money.</p>
-    </nav>
+    </div>
   </section>
 
   <!-- 01 ABOUT -->
