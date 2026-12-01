@@ -49,7 +49,8 @@ def pct(new, old):
 
 def compute(prices: pd.DataFrame) -> dict:
     """prices: daily adjusted closes, one column per ticker, DatetimeIndex."""
-    prices = prices.sort_index().dropna(how="all")
+    # Only days every ticker has, so no row is measured to a different date than as_of.
+    prices = prices.sort_index().dropna()
     last_date = prices.index[-1]
     prior_year = prices[prices.index.year < last_date.year]
     if prior_year.empty:

@@ -42,6 +42,11 @@ jobs:
             echo "No change in paper trading data."
           else
             git commit -m "Update paper trading"
-            git pull --rebase origin main
-            git push
+            # A push can lose a race with another data job landing in the same minute; retry, then fail loudly.
+            for i in 1 2 3; do
+              git pull --rebase origin main && git push && exit 0
+              git rebase --abort 2>/dev/null || true
+              sleep 10
+            done
+            exit 1
           fi
