@@ -221,6 +221,47 @@
         <p class="rate-rev">Revision log: $175 in 2024, $128 after the audit, $186 in the December 2026 update.</p>
       </aside>
     </article>
+
+    <article id="ttwo" class="memo reveal">
+      <div class="memo-main">
+        <p class="memo-tag">Equity research <span class="sep">/</span> Interactive entertainment</p>
+        <h3>Take-Two Interactive Equity Valuation</h3>
+        <p class="memo-meta">December 2026, after the GTA VI launch <span class="sep">/</span> DCF, EA take-private cross check, valuation bands</p>
+
+        <p class="memo-thesis">GTA VI posted the biggest entertainment launch on record, but at $238 the price already needs Take-Two to keep about 28% of bookings as free cash, a level it has never sustained. My draft said long; discounting the cash flows reversed it.</p>
+
+        <div class="scen" aria-label="DCF value per share in three cases">
+          <div><span class="scen-k">Bear</span><span class="scen-v">$116</span><span class="scen-d scen-dn">&minus;51%</span></div>
+          <div class="scen-base"><span class="scen-k">Base</span><span class="scen-v">$185</span><span class="scen-d scen-dn">&minus;22%</span></div>
+          <div><span class="scen-k">Bull</span><span class="scen-v">$306</span><span class="scen-d scen-up">+29%</span></div>
+        </div>
+        <p class="scen-cap">DCF per share at 15%, 22% and 28% free cash flow margins and an 8.57% WACC, versus $237.61 on Nov 30, 2026. Analysis date, not a live price.</p>
+
+        <div class="mind">
+          <p class="mind-k">What would change my mind</p>
+          <p>FY28 guidance in May 2027 pointing to $2.5 billion or more of operating cash flow would make the price look fair; a soft guide or an Online delay would move it toward the bear case.</p>
+        </div>
+
+        <p class="memo-links">
+          <a class="go" href="memos/ttwo.html">Read the memo</a>
+        </p>
+      </div>
+
+      <aside class="ratebox">
+        <p class="rate-call">Modestly overvalued</p>
+        <p class="rate-k">Fair value range</p>
+        <p class="rate-v">$185 to $220</p>
+        <p class="rate-n">Versus $237.61 on Nov 30, 2026, the analysis date</p>
+        <dl class="rate-rows">
+          <div><dt>DCF, base</dt><dd>$185</dd></div>
+          <div><dt>DCF, scenario weighted</dt><dd>$220</dd></div>
+          <div><dt>EA precedent, unaffected</dt><dd>$211</dd></div>
+          <div><dt>WACC</dt><dd>8.57%</dd></div>
+          <div><dt>Terminal growth</dt><dd>3.0%</dd></div>
+        </dl>
+        <p class="rate-rev">Revision log: $266 target in the Nov 16 draft, $185 base case in the December 2026 model.</p>
+      </aside>
+    </article>
   </section>
 
   <!-- 02 MODELS  (id kept as #work so existing links still resolve) -->
@@ -602,12 +643,17 @@
       <li>
         <p class="me-h">Offline tests</p>
         <p class="me-d">Synthetic prices, run offline. They check that a rerun changes nothing, that a run split across days equals one continuous run, and that no forecast uses later data.</p>
-        <p class="me-f"><a href="https://github.com/mejiba26/mejiba26.github.io/blob/main/scripts/dev/test_update_vol.py" target="_blank" rel="noopener">test_update_vol.py</a> <a href="https://github.com/mejiba26/mejiba26.github.io/blob/main/scripts/dev/test_paper_trade.py" target="_blank" rel="noopener">test_paper_trade.py</a> <a href="https://github.com/mejiba26/mejiba26.github.io/blob/main/scripts/dev/test_update_market.py" target="_blank" rel="noopener">test_update_market.py</a> <a href="https://github.com/mejiba26/mejiba26.github.io/blob/main/scripts/dev/test_update_spotlight.py" target="_blank" rel="noopener">test_update_spotlight.py</a> <a href="https://github.com/mejiba26/mejiba26.github.io/blob/main/scripts/dev/test_portfolio_model.py" target="_blank" rel="noopener">test_portfolio_model.py</a></p>
+        <p class="me-f"><a href="https://github.com/mejiba26/mejiba26.github.io/blob/main/scripts/dev/test_update_vol.py" target="_blank" rel="noopener">test_update_vol.py</a> <a href="https://github.com/mejiba26/mejiba26.github.io/blob/main/scripts/dev/test_paper_trade.py" target="_blank" rel="noopener">test_paper_trade.py</a> <a href="https://github.com/mejiba26/mejiba26.github.io/blob/main/scripts/dev/test_update_market.py" target="_blank" rel="noopener">test_update_market.py</a> <a href="https://github.com/mejiba26/mejiba26.github.io/blob/main/scripts/dev/test_update_spotlight.py" target="_blank" rel="noopener">test_update_spotlight.py</a> <a href="https://github.com/mejiba26/mejiba26.github.io/blob/main/scripts/dev/test_portfolio_model.py" target="_blank" rel="noopener">test_portfolio_model.py</a> <a href="https://github.com/mejiba26/mejiba26.github.io/blob/main/scripts/dev/test_memo_figures.py" target="_blank" rel="noopener">test_memo_figures.py</a></p>
       </li>
       <li>
         <p class="me-h">RTX valuation model</p>
         <p class="me-d">The free cash flow model, peer multiples and sensitivity grid behind the December 2026 RTX memo. Inputs are written into the file with their sources, and it runs offline.</p>
         <p class="me-f"><a href="https://github.com/mejiba26/mejiba26.github.io/blob/main/scripts/rtx_dcf.py" target="_blank" rel="noopener">scripts/rtx_dcf.py</a> <a href="memos/rtx.html">memos/rtx.html</a></p>
+      </li>
+      <li>
+        <p class="me-h">Take-Two valuation model</p>
+        <p class="me-d">The free cash flow model, scenario cash margins, sensitivity grids and EA take-private cross check behind the December 2026 Take-Two memo. Inputs are written into the file with their sources, it checks itself on every run, and it runs offline.</p>
+        <p class="me-f"><a href="https://github.com/mejiba26/mejiba26.github.io/blob/main/scripts/ttwo_model.py" target="_blank" rel="noopener">scripts/ttwo_model.py</a> <a href="memos/ttwo.html">memos/ttwo.html</a></p>
       </li>
     </ol>
 
@@ -620,6 +666,7 @@ pip install pandas==3.1.1 numpy==2.5.4 scipy==1.18.1 scikit-learn==1.9.1
 
 python scripts/dev/test_update_market.py
 python scripts/dev/test_update_spotlight.py
+python scripts/dev/test_memo_figures.py
 python scripts/dev/test_paper_trade.py
 python scripts/dev/test_update_vol.py
 python scripts/dev/test_portfolio_model.py</code></pre>

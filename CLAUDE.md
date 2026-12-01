@@ -27,8 +27,8 @@ roles. He has traded equities and index futures independently since 2020.
   link it as `style.css?v=YYYYMMDD`. Pages serves the stylesheet with a short
   cache lifetime but serves the HTML fresh, so without a version bump a
   returning visitor gets new markup against their cached CSS and the page
-  renders unstyled. This has happened twice. Set the date in `index.html` and
-  `memos/rtx.html` together, in the same commit as the CSS change.
+  renders unstyled. This has happened twice. Set the date in `index.html`,
+  `memos/rtx.html` and `memos/ttwo.html` together, in the same commit as the CSS change.
 - Python lives in `scripts/`. Generated data lives in `data/`.
 - Generated data files **are committed** to the repo. That is intentional:
   the commit history is the time series.

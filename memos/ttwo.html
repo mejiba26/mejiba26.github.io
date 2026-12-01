@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Take-Two Interactive Equity Valuation | Brian Mejia-Lopez</title>
+
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+
+<meta name="description" content="Equity valuation memo on Take-Two Interactive (TTWO) after the GTA VI launch by Brian Mejia-Lopez. DCF at an 8.57% WACC with bear, base and bull cash margin scenarios, the EA take-private as a cross check, valuation bands and dated checkpoints.">
+
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://mejiba26.github.io/memos/ttwo.html">
+<meta property="og:title" content="Take-Two Interactive Equity Valuation">
+<meta property="og:description" content="Fair value of $185 to $220 per share against $237.61 on November 30, 2026: modestly overvalued. The price needs Take-Two to keep about 28% of bookings as free cash, a level it has never sustained.">
+<meta property="og:image" content="https://mejiba26.github.io/og-image.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=20261201b">
+</head>
+<body class="memo-page">
+
+<a class="skiplink" href="#memo-main">Skip to content</a>
+
+<header class="mast">
+  <div class="wrap mast-in">
+    <p class="mast-name">Brian Mejia-Lopez</p>
+    <nav class="mastnav" aria-label="Sections">
+    <a href="../index.html">Back to the desk</a>
+    <a href="../index.html#memos">Memos</a>
+    <a href="../index.html#work">Models</a>
+    <a href="../index.html#market">Live Desk</a>
+    <a href="../index.html#methods">Methods</a>
+    <a href="../index.html#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+
+
+<main id="memo-main" class="wrap memo-doc">
+
+  <!-- NOTE HEADER -->
+  <div class="note-top">
+    <div class="note-title-block">
+      <p class="kicker">Equity research <span class="sep">/</span> Interactive entertainment <span class="sep">/</span> Large cap</p>
+      <h1 class="doc-h1">Take-Two Interactive</h1>
+      <p class="doc-sub">Equity valuation after the GTA VI launch, December 2026. Free cash flow model at an 8.57% WACC across three cash margin scenarios, cross checked against the Electronic Arts take-private.</p>
+    </div>
+
+    <aside class="ratebox doc-rate">
+      <p class="rate-call">Modestly overvalued</p>
+      <p class="rate-k">Fair value range</p>
+      <p class="rate-v">$185 to $220</p>
+      <p class="rate-n">Versus $237.61 on Nov 30, 2026, the analysis date</p>
+      <dl class="rate-rows">
+        <div><dt>DCF, base case</dt><dd>$185.34</dd></div>
+        <div><dt>DCF, scenario weighted</dt><dd>$219.78</dd></div>
+        <div><dt>DCF bear to bull</dt><dd>$116 to $306</dd></div>
+        <div><dt>EA precedent, unaffected</dt><dd>$211.44</dd></div>
+        <div><dt>WACC</dt><dd>8.57%</dd></div>
+        <div><dt>Base case vs price</dt><dd>&minus;22%</dd></div>
+      </dl>
+      <p class="rate-rev">Conclusion: modestly overvalued. The price sits 8% above the range and needs bull case cash margins.</p>
+    </aside>
+  </div>
+
+  <dl class="cred doc-meta">
+    <div class="cred-cell"><dt>Analyst</dt><dd>Brian Mejia-Lopez</dd></div>
+    <div class="cred-cell"><dt>First written</dt><dd>November 2026</dd></div>
+    <div class="cred-cell"><dt>Updated</dt><dd>December 2026</dd></div>
+    <div class="cred-cell"><dt>Price date</dt><dd>November 30, 2026</dd></div>
+    <div class="cred-cell"><dt>Benchmarks</dt><dd>EA take-private, Street targets, Morningstar</dd></div>
+    <div class="cred-cell"><dt>Model</dt><dd><a href="https://github.com/mejiba26/mejiba26.github.io/blob/main/scripts/ttwo_model.py" target="_blank" rel="noopener">scripts/ttwo_model.py</a></dd></div>
+  </dl>
+
+  <p class="purpose">
+    <b>Scope</b> An independent student valuation written in the two weeks around the Grand Theft Auto VI launch on November 19, 2026. Company figures come from Take-Two's 10-K for fiscal 2026 and its Q2 fiscal 2027 release; launch figures from Take-Two and named third parties; market data as of the November 30, 2026 close. Take-Two's fiscal year ends March 31.
+    <b>Disclaimer</b> Not investment advice, not a recommendation, and not a price target. Values and bands are estimates of intrinsic value on the price date.
+  </p>
+
+  <!-- SUMMARY -->
+  <section class="doc-sec">
+    <h2 class="doc-h2">Summary</h2>
+    <p>GTA VI is the largest entertainment launch on record: Take-Two reports $3.79 billion of day one retail sales and 32.5 million units sold before release. The launch removed the risk the market feared most. It did not answer the question that sets the value: how much cash the business keeps once the launch spike passes and GTA VI Online takes over.</p>
+    <p>The free cash flow model discounts four years of bookings at an 8.57% WACC. In the base case, Online earns two to three times what GTA V Online earns today and Take-Two keeps 22% of bookings as free cash, in line with the GTA V Online peak years. That gives $185.34 per share, 22% below the $237.61 price. Weighting bear, base and bull 20/40/40 gives $219.78. The Electronic Arts take-private, priced on EA's unaffected multiple, gives $211.44.</p>
+    <p>To justify $237.61, Take-Two must keep about 28% of base case bookings as free cash every year. Electronic Arts does that today; Take-Two never has. The price already assumes the bull case on profitability, so the conclusion is modestly overvalued.</p>
+  </section>
+
+  <!-- DECISION FRAMEWORK -->
+  <section class="doc-sec">
+    <h2 class="doc-h2">Valuation bands and checkpoints</h2>
+    <p>The bands turn the model into a decision a reader can apply as the price moves. Each edge is a model output, not a judgment call.</p>
+    <div class="paper-scroll">
+      <table class="doc-table">
+        <caption>Valuation bands, per share. Source: scripts/ttwo_model.py.</caption>
+        <thead><tr><th scope="col">Price</th><th scope="col">Reading</th><th scope="col">What the buyer is paying for</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Below $185</th><td class="up">Undervalued</td><td>Less than the base case: Online only needs to match GTA V era cash margins</td></tr>
+          <tr><th scope="row">$185 to $220</th><td>Fairly valued</td><td>Base case plus part of the bull case, at the 20/40/40 weighting</td></tr>
+          <tr class="row-base"><th scope="row">Above $220 <span class="star">now</span></th><td class="down">Overvalued</td><td>Bull case cash margins, at or above Electronic Arts' 29%, held for good</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="paper-scroll">
+      <table class="doc-table">
+        <caption>Dated checkpoints and the thresholds that would move the call.</caption>
+        <thead><tr><th scope="col">Date</th><th scope="col">Event</th><th scope="col">Threshold</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Early Feb 2027</th><td>Q3 FY27 results, the launch quarter, with the first official GTA VI unit count</td><td>Net bookings above the $3.50 billion top of guidance, and FY27 guidance raised</td></tr>
+          <tr><th scope="row">About Mar 2027</th><td>Expected PC release, with GTA VI Online shortly after (expert call cited by Piper Sandler)</td><td>Ships on schedule; a slip pushes Online cash flow out a year</td></tr>
+          <tr class="row-base"><th scope="row">May 2027 <span class="star">key</span></th><td>FY27 results and the first FY28 guidance</td><td>FY28 operating cash flow guided near $2.5 billion or more supports the price; near $2 billion supports the base case</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- LAUNCH -->
+  <section class="doc-sec">
+    <h2 class="doc-h2">What the launch delivered</h2>
+    <p>Only the day one figures are official. Take-Two's first full count arrives with the Q3 fiscal 2027 results in February 2027.</p>
+    <div class="paper-scroll">
+      <table class="doc-table">
+        <caption>GTA VI launch figures. Sources as listed.</caption>
+        <thead><tr><th scope="col">Measure</th><th scope="col" class="n">Figure</th><th scope="col">Source</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Day one retail sales, through Nov 19</th><td class="n">$3.79 bn</td><td><a href="https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records" target="_blank" rel="noopener">Take-Two release</a>, company estimate</td></tr>
+          <tr><th scope="row">Units sold before release</th><td class="n">32.5 m</td><td><a href="https://www.take2games.com/ir/news/grand-theft-auto-vi-shatters-entertainment-box-office-records" target="_blank" rel="noopener">Take-Two release</a></td></tr>
+          <tr><th scope="row">Units, launch weekend</th><td class="n">about 45 m</td><td>Third party data cited by <a href="https://au.investing.com/news/stock-market-news/taketwo-interactive-stock-price-target-raised-to-305-by-piper-sandler-on-gta-6-launch-93CH-4800963" target="_blank" rel="noopener">Piper Sandler</a>, estimate</td></tr>
+          <tr><th scope="row">Units, first week, about 76% on PS5</th><td class="n">about 53 m</td><td><a href="https://maketecheasier.com/alinea-analytics-gta-6-53-million-first-week/" target="_blank" rel="noopener">Alinea Analytics</a>, estimate</td></tr>
+          <tr><th scope="row">Buy side expectation, whole quarter</th><td class="n">45 to 50 m</td><td><a href="https://au.investing.com/news/stock-market-news/taketwo-interactive-stock-price-target-raised-to-305-by-piper-sandler-on-gta-6-launch-93CH-4800963" target="_blank" rel="noopener">Piper Sandler</a></td></tr>
+          <tr><th scope="row">GTA V, 2013, units sold in</th><td class="n">about 29 m in six weeks</td><td>Take-Two, via <a href="https://maketecheasier.com/alinea-analytics-gta-6-53-million-first-week/" target="_blank" rel="noopener">Make Tech Easier</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="doc-note">First week sales of about 53 million against Oppenheimer's 66 million for all of fiscal 2027 suggest most of this year's full game demand is already sold. Fiscal 2028 then rests on the PC release and on Online, neither of which has launched.</p>
+  </section>
+
+  <!-- FILINGS -->
+  <section class="doc-sec">
+    <h2 class="doc-h2">What the filings show</h2>
+    <p>Bookings are guided up about 20% this year, but cash is thin: guidance implies roughly 12% of bookings as operating cash flow. In the GTA V Online peak years the figure was 23% to 29%.</p>
+    <div class="paper-scroll">
+      <table class="doc-table">
+        <caption>Take-Two filings, in billions unless stated.</caption>
+        <thead><tr><th scope="col">Item</th><th scope="col" class="n">Figure</th><th scope="col">Filing</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">FY19 operating cash flow / net bookings</th><td class="n">0.844 / 2.929, 28.8%</td><td><a href="https://www.sec.gov/Archives/edgar/data/946581/000110465920064269/tm2020214d1_ex99-1.htm" target="_blank" rel="noopener">FY20 results release</a></td></tr>
+          <tr><th scope="row">FY20 operating cash flow / net bookings</th><td class="n">0.686 / 2.990, 22.9%</td><td><a href="https://www.sec.gov/Archives/edgar/data/946581/000110465920064269/tm2020214d1_ex99-1.htm" target="_blank" rel="noopener">FY20 results release</a></td></tr>
+          <tr class="row-rule"><th scope="row">FY26 net bookings, Apr 2025 to Mar 2026</th><td class="n">6.721, +19%</td><td><a href="https://www.sec.gov/Archives/edgar/data/946581/000162828026037434/ttwo-20260331.htm" target="_blank" rel="noopener">10-K FY26</a></td></tr>
+          <tr><th scope="row">FY26 GAAP net loss</th><td class="n">(0.298)</td><td><a href="https://www.sec.gov/Archives/edgar/data/946581/000162828026037434/ttwo-20260331.htm" target="_blank" rel="noopener">10-K FY26</a></td></tr>
+          <tr><th scope="row">FY26 revenue: mobile, console, PC</th><td class="n">50%, 39%, 11%</td><td><a href="https://www.sec.gov/Archives/edgar/data/946581/000162828026037434/ttwo-20260331.htm" target="_blank" rel="noopener">10-K FY26</a></td></tr>
+          <tr><th scope="row">Five largest customers, share of revenue</th><td class="n">80.6%</td><td><a href="https://www.sec.gov/Archives/edgar/data/946581/000162828026037434/ttwo-20260331.htm" target="_blank" rel="noopener">10-K FY26</a></td></tr>
+          <tr class="row-rule"><th scope="row">Q2 FY27 net bookings, Jul to Sep 2026</th><td class="n down">1.601, &minus;18%</td><td><a href="https://www.sec.gov/Archives/edgar/data/0000946581/000162828026072175/ttwo2q27earningsrelease.htm" target="_blank" rel="noopener">Q2 FY27 release</a></td></tr>
+          <tr><th scope="row">FY27 guidance: net bookings</th><td class="n">8.0 to 8.2</td><td><a href="https://www.sec.gov/Archives/edgar/data/0000946581/000162828026072175/ttwo2q27earningsrelease.htm" target="_blank" rel="noopener">Q2 FY27 release</a></td></tr>
+          <tr><th scope="row">FY27 guidance: operating cash flow, capex</th><td class="n">over 1.0, about 0.29</td><td><a href="https://www.sec.gov/Archives/edgar/data/0000946581/000162828026072175/ttwo2q27earningsrelease.htm" target="_blank" rel="noopener">Q2 FY27 release</a></td></tr>
+          <tr><th scope="row">Q3 FY27 guidance: net bookings</th><td class="n">3.35 to 3.50</td><td><a href="https://www.sec.gov/Archives/edgar/data/0000946581/000162828026072175/ttwo2q27earningsrelease.htm" target="_blank" rel="noopener">Q2 FY27 release</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- DISCOUNT RATE -->
+  <section class="doc-sec">
+    <h2 class="doc-h2">Discount rate</h2>
+    <p>The model values the whole firm, so the discount rate is the weighted average cost of capital. The Treasury yield and equity risk premium match the RTX memo on the same date, so the two valuations are comparable. Debt is a small part of Take-Two's capital, so the cost of equity sets the answer.</p>
+    <div class="paper-scroll">
+      <table class="doc-table">
+        <caption>WACC build, December 2026.</caption>
+        <thead><tr><th scope="col">Input</th><th scope="col" class="n">Value</th><th scope="col">Source</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Beta</th><td class="n">0.92</td><td>Admirals, Nov 19, 2026</td></tr>
+          <tr><th scope="row">Risk free rate, 10 year Treasury</th><td class="n">4.92%</td><td>As in the RTX memo</td></tr>
+          <tr><th scope="row">Equity risk premium, Damodaran implied</th><td class="n">4.20%</td><td>As in the RTX memo</td></tr>
+          <tr class="row-rule"><th scope="row">Cost of equity, CAPM</th><td class="n">8.78%</td><td></td></tr>
+          <tr><th scope="row">Pre tax cost of debt</th><td class="n">6.06%</td><td>FY26 interest 151.4 / $2.5 bn senior notes</td></tr>
+          <tr><th scope="row">Tax rate, statutory</th><td class="n">21.0%</td><td>GAAP effective rate of &minus;50.8% is not meaningful</td></tr>
+          <tr class="row-rule"><th scope="row">After tax cost of debt</th><td class="n">4.78%</td><td></td></tr>
+          <tr><th scope="row">Market value of equity</th><td class="n">$44.5 bn</td><td>187.2 m shares at $237.61</td></tr>
+          <tr><th scope="row">Total debt</th><td class="n">$2.5 bn</td><td>Sep 30, 2026</td></tr>
+          <tr><th scope="row">Weight of equity, weight of debt</th><td class="n">94.6%, 5.4%</td><td></td></tr>
+          <tr class="row-total"><th scope="row">WACC</th><td class="n">8.57%</td><td></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="doc-note">Beta comes from a published figure, not measured on returns as in the RTX memo. Each 0.1 of beta moves the WACC by about 0.4 points and the base value by about $12.</p>
+  </section>
+
+  <!-- CASH FLOW MODEL -->
+  <section class="doc-sec">
+    <h2 class="doc-h2">Free cash flow model</h2>
+    <p>Free cash flow is modeled as a share of net bookings, because bookings are what Take-Two guides to and what the launch drives. The model starts with the rest of fiscal 2027, about $1.03 billion from the guided operating cash flow floor less the second half of capex, then projects fiscal 2028 to 2031 and a 3.0% terminal rate, the same rate as the RTX memo.</p>
+    <div class="paper-scroll">
+      <table class="doc-table">
+        <caption>Scenario drivers, fiscal 2028 to 2031. Bookings in billions.</caption>
+        <thead><tr><th scope="col">Case</th><th scope="col" class="n">FY28</th><th scope="col" class="n">FY29</th><th scope="col" class="n">FY30</th><th scope="col" class="n">FY31</th><th scope="col" class="n">FCF margin</th><th scope="col">What it requires</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Bear</th><td class="n">9.0</td><td class="n">8.8</td><td class="n">8.8</td><td class="n">9.0</td><td class="n">15%</td><td>Online modest; NBA 2K and mobile keep shrinking</td></tr>
+          <tr class="row-base"><th scope="row">Base</th><td class="n">9.8</td><td class="n">9.3</td><td class="n">9.6</td><td class="n">9.9</td><td class="n">22%</td><td>Online two to three times GTA V Online's ~$0.5 bn a year; GTA V era cash margins</td></tr>
+          <tr><th scope="row">Bull</th><td class="n">11.0</td><td class="n">12.0</td><td class="n">12.5</td><td class="n">13.0</td><td class="n">28%</td><td>Online five times GTA V Online or more; margins at Electronic Arts' level</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="paper-scroll">
+      <table class="doc-table">
+        <caption>Projected free cash flow, base case, in billions.</caption>
+        <thead><tr><th scope="col">Fiscal year</th><th scope="col" class="n">H2 FY27</th><th scope="col" class="n">FY28</th><th scope="col" class="n">FY29</th><th scope="col" class="n">FY30</th><th scope="col" class="n">FY31</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Free cash flow</th><td class="n">1.028</td><td class="n">2.156</td><td class="n">2.046</td><td class="n">2.112</td><td class="n">2.178</td></tr>
+          <tr><th scope="row">Present value at 8.57%</th><td class="n">1.000</td><td class="n">1.933</td><td class="n">1.689</td><td class="n">1.606</td><td class="n">1.526</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="paper-scroll">
+      <table class="doc-table">
+        <caption>Bridge from enterprise value to value per share, in billions unless stated. Balance sheet as of September 30, 2026.</caption>
+        <tbody>
+          <tr><th scope="row">Terminal value at end of FY31, 3.0% growth</th><td class="n">40.28</td></tr>
+          <tr><th scope="row">Present value of the terminal value</th><td class="n">28.21</td></tr>
+          <tr class="row-rule"><th scope="row">Enterprise value</th><td class="n">35.97</td></tr>
+          <tr><th scope="row">Less net debt, $2.52 bn of debt less $1.67 bn of cash and investments</th><td class="n">0.85</td></tr>
+          <tr class="row-rule"><th scope="row">Equity value</th><td class="n">35.12</td></tr>
+          <tr><th scope="row">Diluted shares, FY27 guidance</th><td class="n">0.1895</td></tr>
+          <tr class="row-total"><th scope="row">Intrinsic value per share</th><td class="n">$185.34</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="doc-note">The terminal value is 78% of enterprise value. The cash margin it rests on is the single most important input, which is why the first grid below varies it directly.</p>
+  </section>
+
+  <!-- SENSITIVITY -->
+  <section class="doc-sec">
+    <h2 class="doc-h2">Sensitivity</h2>
+    <p>Three inputs move the answer most: the cash margin, the discount rate and the terminal growth rate. Each point of cash margin is worth about $8 a share.</p>
+    <div class="paper-scroll">
+      <table class="doc-table grid-table">
+        <caption>Intrinsic value per share, base bookings path, by WACC and free cash flow margin.</caption>
+        <thead>
+          <tr><th scope="col">WACC</th><th scope="col" class="n">16%</th><th scope="col" class="n">19%</th><th scope="col" class="n">22%</th><th scope="col" class="n">25%</th><th scope="col" class="n">28%</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">7.57%</th><td class="n">164.79</td><td class="n">195.53</td><td class="n">226.27</td><td class="n">257.01</td><td class="n">287.76</td></tr>
+          <tr><th scope="row">8.07%</th><td class="n">148.43</td><td class="n">176.11</td><td class="n">203.79</td><td class="n">231.46</td><td class="n">259.14</td></tr>
+          <tr class="row-base"><th scope="row">8.57% <span class="star">base</span></th><td class="n">135.02</td><td class="n">160.18</td><td class="n cell-base">185.34</td><td class="n">210.50</td><td class="n">235.67</td></tr>
+          <tr><th scope="row">9.07%</th><td class="n">123.81</td><td class="n">146.87</td><td class="n">169.93</td><td class="n">192.99</td><td class="n">216.06</td></tr>
+          <tr><th scope="row">9.57%</th><td class="n">114.30</td><td class="n">135.59</td><td class="n">156.87</td><td class="n">178.15</td><td class="n">199.43</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="paper-scroll">
+      <table class="doc-table grid-table">
+        <caption>Intrinsic value per share, base case, by WACC and terminal growth.</caption>
+        <thead>
+          <tr><th scope="col">WACC</th><th scope="col" class="n">g = 2.0%</th><th scope="col" class="n">2.5%</th><th scope="col" class="n">3.0%</th><th scope="col" class="n">3.5%</th><th scope="col" class="n">4.0%</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">7.57%</th><td class="n">190.85</td><td class="n">206.82</td><td class="n">226.27</td><td class="n">250.51</td><td class="n">281.53</td></tr>
+          <tr><th scope="row">8.07%</th><td class="n">174.94</td><td class="n">188.07</td><td class="n">203.79</td><td class="n">222.95</td><td class="n">246.81</td></tr>
+          <tr class="row-base"><th scope="row">8.57% <span class="star">base</span></th><td class="n">161.45</td><td class="n">172.41</td><td class="n cell-base">185.34</td><td class="n">200.82</td><td class="n">219.68</td></tr>
+          <tr><th scope="row">9.07%</th><td class="n">149.87</td><td class="n">159.14</td><td class="n">169.93</td><td class="n">182.66</td><td class="n">197.91</td></tr>
+          <tr><th scope="row">9.57%</th><td class="n">139.82</td><td class="n">147.74</td><td class="n">156.87</td><td class="n">167.50</td><td class="n">180.04</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="paper-scroll">
+      <table class="doc-table">
+        <caption>Scenarios at an 8.57% WACC and 3.0% terminal growth.</caption>
+        <thead><tr><th scope="col">Case</th><th scope="col" class="n">Weight</th><th scope="col" class="n">Value per share</th><th scope="col" class="n">Versus $237.61</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Bear</th><td class="n">20%</td><td class="n">$115.53</td><td class="n down">&minus;51%</td></tr>
+          <tr class="row-base"><th scope="row">Base</th><td class="n">40%</td><td class="n">$185.34</td><td class="n down">&minus;22%</td></tr>
+          <tr><th scope="row">Bull</th><td class="n">40%</td><td class="n">$306.35</td><td class="n up">+29%</td></tr>
+          <tr class="row-total"><th scope="row">Weighted</th><td class="n">100%</td><td class="n">$219.78</td><td class="n down">&minus;8%</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="doc-note">The 40% bull weight reflects a launch that beat every expectation. At a more cautious 25/50/25 the weighted value is $198.14, 17% below the price.</p>
+  </section>
+
+  <!-- RELATIVE VALUATION -->
+  <section class="doc-sec">
+    <h2 class="doc-h2">Cross checks</h2>
+    <p>Electronic Arts is the closest comparable, and it is no longer listed: a consortium of PIF, Silver Lake and Affinity Partners took it private for about $55 billion, $210 a share, closing in August 2026. That makes it a real price paid for a large console and mobile publisher rather than a quoted multiple.</p>
+    <div class="paper-scroll">
+      <table class="doc-table">
+        <caption>Cross checks, per share. Sources as listed.</caption>
+        <thead><tr><th scope="col">Method</th><th scope="col" class="n">Value per share</th><th scope="col">Basis</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">EA precedent, unaffected price</th><td class="n">$211.44</td><td>19.0 times free cash flow (23.7 times at the deal price, scaled to EA's $168.32 unaffected price) on base FY28 free cash flow of $2.16 bn</td></tr>
+          <tr><th scope="row">EA precedent, deal price</th><td class="n">$264.91</td><td>23.7 times: $55 bn over EA's FY26 free cash flow of $2.32 bn. Includes a 25% control premium; shown, not used</td></tr>
+          <tr><th scope="row">Morningstar fair value estimate</th><td class="n">$170.00</td><td>High uncertainty rating; calls buying at this price "like a coin flip" (Nov 19, 2026)</td></tr>
+          <tr><th scope="row">Simply Wall St DCF</th><td class="n">about $210</td><td>Cash flow model roughly in line with a $210 price (Nov 22, 2026)</td></tr>
+          <tr><th scope="row">Street price targets</th><td class="n">$262 to $330</td><td>28 of 29 analysts at Buy; mean about $284 before launch; Piper Sandler $305, Oppenheimer $300 after</td></tr>
+          <tr class="row-rule"><th scope="row">Market price</th><td class="n">$237.61</td><td>Close on November 30, 2026; about 19.3 times Oppenheimer's FY28 EPS of $12.29</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="doc-note">Electronic Arts kept 28.9% of fiscal 2026 bookings as free cash ($2.32 bn of $8.03 bn). That is the margin Take-Two's price requires, which shows it is achievable for a mature publisher. Take-Two has not reached it, and half its revenue comes from mobile, where Apple and Google set the platform fees.</p>
+  </section>
+
+  <!-- REVISION LOG -->
+  <section class="doc-sec">
+    <h2 class="doc-h2">Revision log</h2>
+    <div class="revhead">
+      <div>
+        <p class="rev-k">Draft, Nov 16, 2026</p>
+        <p class="rev-v rev-old">$266</p>
+        <p class="rev-n">Long; weighted target, about 10% upside</p>
+      </div>
+      <p class="rev-arrow" aria-hidden="true">&#8594;</p>
+      <div>
+        <p class="rev-k">Post launch, Dec 1</p>
+        <p class="rev-v rev-old">$279</p>
+        <p class="rev-n">Long; buy in stages; undiscounted</p>
+      </div>
+      <p class="rev-arrow" aria-hidden="true">&#8594;</p>
+      <div>
+        <p class="rev-k">December 2026 model</p>
+        <p class="rev-v">$185</p>
+        <p class="rev-n">Base case, 22% below the Nov 30 price</p>
+      </div>
+    </div>
+
+    <p class="rev-h">From draft to this memo</p>
+    <p>The draft argued for a long position. Rebuilding it as a discounted cash flow model reversed the call. Every change is listed so a reader can see what moved and why.</p>
+    <ol class="revlist">
+      <li>
+        <p class="rev-h">Price</p>
+        <p>The draft used about $241 on November 16. The actual close that day was $213.47, so the draft's market value and multiples were overstated. This memo uses the $237.61 close on November 30.</p>
+      </li>
+      <li>
+        <p class="rev-h">Online assumptions</p>
+        <p>The draft's base case assumed Online at four to five times GTA V Online while its bull case called two to three times conservative. The cases now run in order: base two to three times, bull five times or more.</p>
+      </li>
+      <li>
+        <p class="rev-h">Valuation method</p>
+        <p>The draft applied 14 to 23 times EBITDA to a single year and did not discount. This memo discounts four years of free cash flow at an 8.57% WACC, the method used for RTX. This change did most of the work: it moved the base case from $210 to $185 and the bull case from $423 to $306.</p>
+      </li>
+      <li>
+        <p class="rev-h">Multiple check</p>
+        <p>The draft said the stock traded at about 16 times FY28 EBITDA. That figure was a consensus number that implied a 32% margin, above any margin in the draft's own scenarios. On the draft's base case the multiple was about 21 times.</p>
+      </li>
+      <li>
+        <p class="rev-h">A published model</p>
+        <p>The draft cited a spreadsheet that was never published. The model is now scripts/ttwo_model.py, with every input and source written into the file, and it runs offline.</p>
+      </li>
+      <li>
+        <p class="rev-h">Conclusion</p>
+        <p>Moved from long with about 10% upside to modestly overvalued ($185 to $220 against $237.61).</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- RISKS AND WHAT WOULD CHANGE MY MIND -->
+  <section class="doc-sec">
+    <h2 class="doc-h2">The case against</h2>
+    <p>Stated plainly. The launch beat every expectation, 28 of 29 analysts rate the stock a Buy, and the Street's $284 to $305 targets sit well above this range. Electronic Arts shows a mature publisher can keep 29% of bookings as cash, and its buyers paid 23.7 times free cash flow for that. On the deal multiple, the base case is worth $265. GTA V Online earned for more than a decade; a larger game on a larger installed base could do more. A PC release, a strong Online launch and the planned workforce cuts could all lift margins faster than this model allows.</p>
+    <p>The case for this memo's range is that none of that is in the numbers yet. Fiscal 2027 guidance implies about 12% of bookings as cash, Q2 bookings fell 18% and missed guidance, and the price already needs the bull case.</p>
+
+    <div class="mind">
+      <p class="mind-k">What would change my mind</p>
+      <p>The market price implies a free cash flow margin of 28.2% on base case bookings, or about $2.8 billion of free cash a year by fiscal 2031. That is Electronic Arts' margin today and above anything Take-Two has sustained. FY28 guidance that points to operating cash flow of $2.5 billion or more, or early GTA VI Online spending per player running well ahead of GTA V Online's, would make the price look fair. A soft FY28 guide, a PC or Online delay, or NBA 2K and mobile declining at Q2's pace would move the value toward the bear case.</p>
+    </div>
+
+    <p class="memo-links">
+      <a href="https://github.com/mejiba26/mejiba26.github.io/blob/main/scripts/ttwo_model.py" target="_blank" rel="noopener">The model, scripts/ttwo_model.py</a>
+      <a href="rtx.html">RTX memo, the same method</a>
+      <a class="go" href="../index.html#memos">Back to the desk</a>
+    </p>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-in">
+    <p>&copy; 2026 Brian Mejia-Lopez</p>
+    <p class="footer-note">Student research written in 2026. Prices and multiples are as of the dates stated. Launch unit figures after day one are third party estimates. Nothing here is investment advice.</p>
+  </div>
+</footer>
+
+<script>
+  // Fade in. Same as memos/rtx.html: tags cards with .fade and adds .is-visible on screen.
+  (function () {
+    if (!('IntersectionObserver' in window)) return;
+    const io = new IntersectionObserver(entries => {
+      let n = 0;
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.style.transitionDelay = Math.min(n++ * 70, 350) + 'ms';
+          e.target.classList.add('is-visible');
+        } else if (!e.boundingClientRect.height) {
+          e.target.classList.remove('is-visible');
+        }
+      });
+    }, { rootMargin: '0px 0px -6% 0px' });
+    document.querySelectorAll('.cred-cell, .doc-sec').forEach(el => {
+      el.classList.add('fade');
+      io.observe(el);
+    });
+  })();
+</script>
+</body>
+</html>
