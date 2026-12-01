@@ -580,7 +580,7 @@ h2 {
   margin: 16px 0 3px;
 }
 
-.memo-main p:not(.project-field):not(.memo-tag):not(.memo-meta):not(.memo-links),
+.memo-main p:not(.project-field):not(.memo-tag):not(.memo-meta):not(.memo-links):not(.memo-thesis):not(.scen-cap),
 .model-body p:not(.project-field):not(.mind-k):not(.memo-links):not(.project-note) {
   margin: 0;
   font-size: 0.93rem;
@@ -645,8 +645,37 @@ h2 {
 .memo-links a.go[target="_blank"]::after { content: " \2197"; }
 .link-soon { color: var(--ink-40); font-style: italic; }
 
+/* Memo card: verdict first, then the bear / base / bull row */
+.memo-thesis { font-size: 1.04rem; line-height: 1.55; margin: 14px 0 0; max-width: 60ch; }
+.scen {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border: 1px solid var(--line);
+  margin: 20px 0 0;
+}
+.scen > div { padding: 12px 16px 11px; border-right: 1px solid var(--line); display: flex; flex-direction: column; gap: 3px; }
+.scen > div:last-child { border-right: none; }
+.scen .scen-base { background: rgba(58, 107, 99, 0.07); box-shadow: inset 0 2px 0 var(--teal); }
+.scen-k { font-family: var(--mono); font-size: 0.69rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--ink-70); }
+.scen-v { font-family: var(--display); font-size: 1.6rem; font-weight: 600; line-height: 1.1; }
+.scen-d { font-family: var(--mono); font-size: 0.78rem; font-weight: 500; }
+.scen-up { color: var(--teal); }
+.scen-dn { color: var(--brick); }
+.scen-cap { font-family: var(--mono); font-size: 0.7rem; line-height: 1.6; color: var(--ink-70); margin: 7px 0 0; }
+
 /* Rating style panel */
 .ratebox { background: var(--paper-dim); padding: 24px 22px 20px; }
+.rate-call {
+  display: inline-block;
+  font-family: var(--mono);
+  font-size: 0.69rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--card);
+  background: var(--teal);
+  padding: 3px 8px;
+  margin: 0 0 14px;
+}
 .rate-k {
   font-family: var(--mono);
   font-size: 0.6rem;

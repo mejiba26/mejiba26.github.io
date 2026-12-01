@@ -8,18 +8,18 @@
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 
-<meta name="description" content="Equity valuation memo on RTX Corporation by Brian Mejia-Lopez. DCF at a 6.15% WACC, peer multiples, sensitivity grid and a full revision log.">
+<meta name="description" content="Equity valuation memo on RTX Corporation by Brian Mejia-Lopez. Updated December 2026: DCF at a 7.28% WACC on normalized cash flow, defense and commercial aerospace peer multiples, sensitivity grid and a full revision log.">
 
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://mejiba26.github.io/memos/rtx.html">
 <meta property="og:title" content="RTX Corporation Equity Valuation">
-<meta property="og:description" content="Fair value of $125 to $133 per share against $122 at the time of analysis. DCF at a 6.15% WACC, cross checked against peer multiples, with every revision documented.">
+<meta property="og:description" content="Fair value of $186 to $213 per share against $199.17 on December 1, 2026: fairly valued. DCF on normalized cash flow, cross checked against peer multiples, with every revision documented.">
 <meta property="og:image" content="https://mejiba26.github.io/og-image.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../style.css?v=20261201">
+<link rel="stylesheet" href="../style.css?v=20261201b">
 </head>
 <body class="memo-page">
 
@@ -48,45 +48,46 @@
     <div class="note-title-block">
       <p class="kicker">Equity research <span class="sep">/</span> Aerospace and defense <span class="sep">/</span> Large cap</p>
       <h1 class="doc-h1">RTX Corporation</h1>
-      <p class="doc-sub">Equity valuation. Free cash flow model at a 6.15% WACC, cross checked against peer P/E and EV/EBITDA multiples.</p>
+      <p class="doc-sub">Equity valuation, updated December 2026. Free cash flow model at a 7.28% WACC on normalized cash flow, cross checked against defense and commercial aerospace peer multiples.</p>
     </div>
 
     <aside class="ratebox doc-rate">
+      <p class="rate-call">Fairly valued</p>
       <p class="rate-k">Fair value range</p>
-      <p class="rate-v">$125 to $133</p>
-      <p class="rate-n">Versus $122.14 on Oct 30, 2024, the analysis date, not a current price</p>
+      <p class="rate-v">$186 to $213</p>
+      <p class="rate-n">Versus $199.17 on Dec 1, 2026, the analysis date</p>
       <dl class="rate-rows">
-        <div><dt>DCF</dt><dd>$128.16</dd></div>
-        <div><dt>EV/EBITDA cross check</dt><dd>$133.10</dd></div>
-        <div><dt>Adjusted P/E cross check</dt><dd>$125.37</dd></div>
-        <div><dt>WACC</dt><dd>6.15%</dd></div>
+        <div><dt>DCF, base case</dt><dd>$186.36</dd></div>
+        <div><dt>P/E, business mix peers</dt><dd>$213.22</dd></div>
+        <div><dt>DCF bear to bull</dt><dd>$168 to $202</dd></div>
+        <div><dt>WACC</dt><dd>7.28%</dd></div>
         <div><dt>Terminal growth</dt><dd>3.0%</dd></div>
-        <div><dt>Implied upside</dt><dd>About 5%</dd></div>
+        <div><dt>Base case vs price</dt><dd>&minus;6%</dd></div>
       </dl>
-      <p class="rate-rev">Conclusion: fairly valued to modestly undervalued.</p>
+      <p class="rate-rev">Conclusion: fairly valued. The price sits inside the range.</p>
     </aside>
   </div>
 
   <dl class="cred doc-meta">
     <div class="cred-cell"><dt>Analyst</dt><dd>Brian Mejia-Lopez</dd></div>
     <div class="cred-cell"><dt>First written</dt><dd>Fall 2024</dd></div>
-    <div class="cred-cell"><dt>Revised</dt><dd>2026, audit and rebuild</dd></div>
-    <div class="cred-cell"><dt>Price date</dt><dd>October 30, 2024</dd></div>
-    <div class="cred-cell"><dt>Peers used</dt><dd>LMT, GD, NOC, BA</dd></div>
-    <div class="cred-cell"><dt>Source</dt><dd><a href="../rtx-valuation.pdf" target="_blank" rel="noopener">Full paper (PDF)</a></dd></div>
+    <div class="cred-cell"><dt>Updated</dt><dd>December 2026</dd></div>
+    <div class="cred-cell"><dt>Price date</dt><dd>December 1, 2026</dd></div>
+    <div class="cred-cell"><dt>Peers used</dt><dd>LMT, GD, NOC, GE, HWM, Safran</dd></div>
+    <div class="cred-cell"><dt>Model</dt><dd><a href="https://github.com/mejiba26/mejiba26.github.io/blob/main/scripts/rtx_dcf.py" target="_blank" rel="noopener">scripts/rtx_dcf.py</a></dd></div>
   </dl>
 
   <p class="purpose">
-    <b>Scope</b> An independent student valuation, written as coursework and rebuilt in 2026 after an audit of the original model. Every figure below is taken from the paper linked above.
-    <b>Disclaimer</b> Not investment advice, not a recommendation, and not a current price target. The price date is October 30, 2024.
+    <b>Scope</b> An independent student valuation, first written as coursework in Fall 2024, audited and rebuilt in 2026, and updated with current data in December 2026. Company figures come from RTX's quarterly results releases; market data is as of December 1, 2026.
+    <b>Disclaimer</b> Not investment advice, not a recommendation, and not a price target. Values are estimates of intrinsic value on the price date.
   </p>
 
   <!-- SUMMARY -->
   <section class="doc-sec">
     <h2 class="doc-h2">Summary</h2>
-    <p>The question the model was built to answer is a narrow one: what is RTX actually worth per share? The free cash flow model discounts four years of projected cash flow and a terminal value at a 6.15% weighted average cost of capital, then bridges from enterprise value to equity value with net debt. That produces $128.16 per share against a price of $122.14 on October 30, 2024, an implied upside of about 5%. The $122.14 is the price on the analysis date, not a current price.</p>
-    <p>Two independent cross checks bracket that figure. Applying the peer median EV/EBITDA of 17.05 times implies $133.10 per share. Applying the peer median P/E of 22.63 times to management's adjusted EPS guidance midpoint implies $125.37 per share. The three methods give a range of $125 to $133, which is why the conclusion is stated as a range rather than a point.</p>
-    <p>On profitability RTX led the peer set it was benchmarked against. Its 19.21% gross margin compared with 12.22% for Lockheed Martin and 3.13% for Boeing. On liquidity it trailed both, with a current ratio of 0.99 and a quick ratio of 0.60.</p>
+    <p>The question is the same one the 2024 memo asked: what is RTX actually worth per share? The free cash flow model starts from $10.69 billion of normalized cash flow, grows it through 2030 on the analyst consensus path, and discounts it at a 7.28% WACC. That gives $186.36 per share against a price of $199.17 on December 1, 2026, about 6% below the market.</p>
+    <p>Peer multiples point higher. RTX is about half commercial aerospace by backlog, so the P/E check blends defense and commercial aerospace peers in that proportion, which implies $213.22. The DCF and the blended P/E give a range of $186 to $213. The price sits inside it, so the conclusion is fairly valued.</p>
+    <p>The 2024 memo concluded modestly undervalued at $125 to $133. The business delivered: sales are up about 10% in 2026 and free cash flow has roughly doubled since 2024. The stock has rerated to match, and the gap has closed.</p>
   </section>
 
   <!-- VALUATION SUMMARY -->
@@ -94,13 +95,16 @@
     <h2 class="doc-h2">Valuation summary</h2>
     <div class="paper-scroll">
       <table class="doc-table">
-        <caption>Per share, all methods. Source: paper, Appendix E.</caption>
+        <caption>Per share, all methods. Source: scripts/rtx_dcf.py.</caption>
         <thead><tr><th scope="col">Method</th><th scope="col" class="n">Value per share</th><th scope="col">Basis</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Free cash flow model</th><td class="n">$128.16</td><td>Four year projection plus terminal value, discounted at a 6.15% WACC, less net debt</td></tr>
-          <tr><th scope="row">EV/EBITDA cross check</th><td class="n">$133.10</td><td>Peer median 17.05 times trailing EBITDA of about $12.47 billion, less net debt</td></tr>
-          <tr><th scope="row">Adjusted P/E cross check</th><td class="n">$125.37</td><td>Peer median 22.63 times the 2024 adjusted EPS guidance midpoint of $5.54</td></tr>
-          <tr class="row-rule"><th scope="row">Market price</th><td class="n">$122.14</td><td>Close on October 30, 2024</td></tr>
+          <tr><th scope="row">Free cash flow model, base</th><td class="n">$186.36</td><td>Consensus growth path, 3.0% terminal growth, 7.28% WACC</td></tr>
+          <tr><th scope="row">P/E, business mix peers</th><td class="n">$213.22</td><td>Blended forward P/E of 26.35 times 2027 consensus EPS of $8.09</td></tr>
+          <tr><th scope="row">EV/EBITDA, business mix peers</th><td class="n">$260.02</td><td>Blended 22.86 times. Shown, not used: see relative valuation</td></tr>
+          <tr><th scope="row">P/E, defense peers only</th><td class="n">$151.31</td><td>The 2024 method, 18.70 times. Shown for comparison</td></tr>
+          <tr><th scope="row">EV/EBITDA, defense peers only</th><td class="n">$163.25</td><td>The 2024 method, 15.05 times. Shown for comparison</td></tr>
+          <tr class="row-rule"><th scope="row">Market price</th><td class="n">$199.17</td><td>Close on December 1, 2026</td></tr>
+          <tr><th scope="row">Base value, 12 months forward</th><td class="n">$200.93</td><td>Base value grown one year at the 7.82% cost of equity, before dividends</td></tr>
         </tbody>
       </table>
     </div>
@@ -109,105 +113,140 @@
   <!-- DISCOUNT RATE -->
   <section class="doc-sec">
     <h2 class="doc-h2">Discount rate</h2>
-    <p>Because the model values the whole firm rather than the equity claim alone, the discount rate is the weighted average cost of capital rather than the cost of equity. The cost of equity comes from CAPM. RTX's low beta reflects a defensive, low volatility profile backed by steady government contracts.</p>
+    <p>The model values the whole firm, so the discount rate is the weighted average cost of capital. The cost of equity comes from CAPM. Beta is measured on two years of weekly returns against the S&amp;P 500, the common terminal default. Longer windows give lower betas (0.59 over three years weekly, 0.28 over five years monthly) and a lower WACC; the two year figure is the more current and the more conservative choice.</p>
     <div class="paper-scroll">
       <table class="doc-table">
-        <caption>WACC build. Source: paper, Appendix B.</caption>
+        <caption>WACC build, 2024 against 2026.</caption>
+        <thead><tr><th scope="col">Input</th><th scope="col" class="n">2024 audit</th><th scope="col" class="n">Dec 2026</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Beta</th><td class="n">0.54</td></tr>
-          <tr><th scope="row">Risk free rate, 10 year Treasury, Oct 30, 2024</th><td class="n">4.28%</td></tr>
-          <tr><th scope="row">Equity risk premium, Damodaran implied, Oct 2024</th><td class="n">4.29%</td></tr>
-          <tr class="row-rule"><th scope="row">Cost of equity, CAPM</th><td class="n">6.60%</td></tr>
-          <tr><th scope="row">Pre tax cost of debt</th><td class="n">5.30%</td></tr>
-          <tr><th scope="row">Effective tax rate, TTM</th><td class="n">16.8%</td></tr>
-          <tr class="row-rule"><th scope="row">After tax cost of debt</th><td class="n">4.41%</td></tr>
-          <tr><th scope="row">Market value of equity</th><td class="n">$162.6 bn</td></tr>
-          <tr><th scope="row">Total debt</th><td class="n">$42.2 bn</td></tr>
-          <tr><th scope="row">Weight of equity, weight of debt</th><td class="n">79.4%, 20.6%</td></tr>
-          <tr class="row-total"><th scope="row">WACC</th><td class="n">6.15%</td></tr>
+          <tr><th scope="row">Beta</th><td class="n">0.54</td><td class="n">0.69</td></tr>
+          <tr><th scope="row">Risk free rate, 10 year Treasury</th><td class="n">4.28%</td><td class="n">4.92%</td></tr>
+          <tr><th scope="row">Equity risk premium, Damodaran implied</th><td class="n">4.29%</td><td class="n">4.20%</td></tr>
+          <tr class="row-rule"><th scope="row">Cost of equity, CAPM</th><td class="n">6.60%</td><td class="n">7.82%</td></tr>
+          <tr><th scope="row">Pre tax cost of debt</th><td class="n">5.30%</td><td class="n">4.16%</td></tr>
+          <tr><th scope="row">Effective tax rate, TTM</th><td class="n">16.8%</td><td class="n">18.7%</td></tr>
+          <tr class="row-rule"><th scope="row">After tax cost of debt</th><td class="n">4.41%</td><td class="n">3.38%</td></tr>
+          <tr><th scope="row">Market value of equity</th><td class="n">$162.6 bn</td><td class="n">$268.8 bn</td></tr>
+          <tr><th scope="row">Total debt</th><td class="n">$42.2 bn</td><td class="n">$37.4 bn</td></tr>
+          <tr><th scope="row">Weight of equity, weight of debt</th><td class="n">79.4%, 20.6%</td><td class="n">87.8%, 12.2%</td></tr>
+          <tr class="row-total"><th scope="row">WACC</th><td class="n">6.15%</td><td class="n">7.28%</td></tr>
         </tbody>
       </table>
     </div>
+    <p class="doc-note">The cost of debt is RTX's average rate on existing debt. The rate on new debt would be higher, about 5.5% to 6%, but with debt at 12% of capital that adds only 0.1 to 0.2 points to the WACC.</p>
   </section>
 
   <!-- CASH FLOW MODEL -->
   <section class="doc-sec">
     <h2 class="doc-h2">Free cash flow model</h2>
-    <p>Free cash flow of $4.7 billion in 2024 is grown through 2028 as defense spending and commercial aftermarket demand recover, then settled into a terminal rate of 3.0%, roughly long run nominal GDP growth and comfortably below the 6.15% discount rate.</p>
+    <p>The starting point is the last four reported quarters, normalized for two items that will not repeat at this size. Pratt and Whitney has been compensating airlines for engines grounded by the powder metal inspection program; those payments peaked in 2025 and management describes them as tailing down. A tariff refund lifted the third quarter of 2026 and will not recur.</p>
     <div class="paper-scroll">
       <table class="doc-table">
-        <caption>Projected free cash flow, in billions. Source: paper, Appendix C.</caption>
-        <thead><tr><th scope="col">Year</th><th scope="col" class="n">2025</th><th scope="col" class="n">2026</th><th scope="col" class="n">2027</th><th scope="col" class="n">2028</th></tr></thead>
+        <caption>Normalized free cash flow, in billions. Source: RTX quarterly results releases and earnings calls.</caption>
         <tbody>
-          <tr><th scope="row">Growth rate</th><td class="n">7%</td><td class="n">12%</td><td class="n">14%</td><td class="n">12%</td></tr>
-          <tr><th scope="row">Free cash flow</th><td class="n">5.029</td><td class="n">5.632</td><td class="n">6.421</td><td class="n">7.192</td></tr>
-          <tr><th scope="row">Present value at 6.15%</th><td class="n">4.739</td><td class="n">4.999</td><td class="n">5.369</td><td class="n">5.665</td></tr>
+          <tr><th scope="row">Free cash flow, Q4 2025 through Q3 2026</th><td class="n">9.501</td></tr>
+          <tr><th scope="row">Add back powder metal compensation, about 1.0 + 0.17 + 0.15 + 0.165</th><td class="n">1.485</td></tr>
+          <tr><th scope="row">Remove the Q3 2026 tariff (IEEPA) recovery</th><td class="n">(0.300)</td></tr>
+          <tr class="row-total"><th scope="row">Normalized free cash flow</th><td class="n">10.686</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <p>Growth for 2027 is the average analyst revenue forecast (23 analysts), on the view that cash flow grows with sales: consensus EPS growth of 4.8% does not imply margin expansion. Growth then tapers evenly to 4% by 2030 and settles at a 3.0% terminal rate, the same rate as the 2024 model. Bear and bull use the lowest and highest analyst forecasts.</p>
+    <div class="paper-scroll">
+      <table class="doc-table">
+        <caption>Projected free cash flow, base case, in billions.</caption>
+        <thead><tr><th scope="col">Year</th><th scope="col" class="n">2027</th><th scope="col" class="n">2028</th><th scope="col" class="n">2029</th><th scope="col" class="n">2030</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Growth rate</th><td class="n">7.9%</td><td class="n">6.6%</td><td class="n">5.3%</td><td class="n">4.0%</td></tr>
+          <tr><th scope="row">Free cash flow</th><td class="n">11.530</td><td class="n">12.291</td><td class="n">12.943</td><td class="n">13.460</td></tr>
+          <tr><th scope="row">Present value at 7.28%</th><td class="n">10.748</td><td class="n">10.680</td><td class="n">10.484</td><td class="n">10.163</td></tr>
         </tbody>
       </table>
     </div>
 
     <div class="paper-scroll">
       <table class="doc-table">
-        <caption>Bridge from enterprise value to value per share, in billions unless stated. Source: paper, Appendix C.</caption>
+        <caption>Bridge from enterprise value to value per share, in billions unless stated. Balance sheet as of September 30, 2026.</caption>
         <tbody>
-          <tr><th scope="row">Terminal value at end of year four, 3.0% growth</th><td class="n">235.16</td></tr>
-          <tr><th scope="row">Present value of the terminal value</th><td class="n">185.28</td></tr>
-          <tr class="row-rule"><th scope="row">Enterprise value</th><td class="n">206.05</td></tr>
-          <tr><th scope="row">Less net debt, $42.16 bn of debt less $6.68 bn of cash</th><td class="n">35.47</td></tr>
-          <tr class="row-rule"><th scope="row">Equity value</th><td class="n">170.58</td></tr>
-          <tr><th scope="row">Shares outstanding</th><td class="n">1.331</td></tr>
-          <tr class="row-total"><th scope="row">Intrinsic value per share</th><td class="n">$128.16</td></tr>
+          <tr><th scope="row">Terminal value at end of 2030, 3.0% growth</th><td class="n">324.20</td></tr>
+          <tr><th scope="row">Present value of the terminal value</th><td class="n">244.79</td></tr>
+          <tr class="row-rule"><th scope="row">Enterprise value</th><td class="n">286.87</td></tr>
+          <tr><th scope="row">Less net debt, $37.38 bn of debt less $9.17 bn of cash</th><td class="n">28.21</td></tr>
+          <tr><th scope="row">Less pension and retiree obligations, after tax</th><td class="n">1.56</td></tr>
+          <tr><th scope="row">Less noncontrolling interest, book value</th><td class="n">1.74</td></tr>
+          <tr><th scope="row">Less remaining powder metal payments, estimate</th><td class="n">0.40</td></tr>
+          <tr class="row-rule"><th scope="row">Equity value</th><td class="n">254.97</td></tr>
+          <tr><th scope="row">Diluted shares</th><td class="n">1.368</td></tr>
+          <tr class="row-total"><th scope="row">Intrinsic value per share</th><td class="n">$186.36</td></tr>
         </tbody>
       </table>
     </div>
+    <p class="doc-note">The terminal value is 85% of enterprise value, which is why the sensitivity grid below matters more than any single year of the forecast.</p>
   </section>
 
   <!-- SENSITIVITY -->
   <section class="doc-sec">
     <h2 class="doc-h2">Sensitivity</h2>
-    <p>The conclusion is a modest single digit one, and it is highly sensitive to the two inputs it rests on. The grid below is the reason this memo reports a range instead of a confident price target. The starred row is the base case.</p>
+    <p>The two inputs that move the answer most are the discount rate and the terminal growth rate. The grid is the reason this memo reports a range rather than a point. The starred row is the base case.</p>
     <div class="paper-scroll">
       <table class="doc-table grid-table">
-        <caption>Intrinsic value per share, by WACC and terminal growth. Source: paper, Appendix C.</caption>
+        <caption>Intrinsic value per share, base growth path, by WACC and terminal growth.</caption>
         <thead>
           <tr><th scope="col">WACC</th><th scope="col" class="n">g = 2.0%</th><th scope="col" class="n">2.5%</th><th scope="col" class="n">3.0%</th><th scope="col" class="n">3.5%</th><th scope="col" class="n">4.0%</th></tr>
         </thead>
         <tbody>
-          <tr><th scope="row">5.50%</th><td class="n">116.31</td><td class="n">138.22</td><td class="n">168.89</td><td class="n">214.91</td><td class="n">291.60</td></tr>
-          <tr><th scope="row">6.00%</th><td class="n">98.14</td><td class="n">114.35</td><td class="n">135.95</td><td class="n">166.19</td><td class="n">211.56</td></tr>
-          <tr class="row-base"><th scope="row">6.15% <span class="star">base</span></th><td class="n">93.55</td><td class="n">108.46</td><td class="n cell-base">128.10</td><td class="n">155.16</td><td class="n">194.81</td></tr>
-          <tr><th scope="row">6.50%</th><td class="n">84.02</td><td class="n">96.44</td><td class="n">112.42</td><td class="n">133.72</td><td class="n">163.54</td></tr>
-          <tr><th scope="row">7.00%</th><td class="n">72.72</td><td class="n">82.53</td><td class="n">94.78</td><td class="n">110.53</td><td class="n">131.53</td></tr>
+          <tr><th scope="row">6.28%</th><td class="n">192.11</td><td class="n">217.49</td><td class="n">250.61</td><td class="n">295.67</td><td class="n">360.51</td></tr>
+          <tr><th scope="row">6.78%</th><td class="n">169.43</td><td class="n">189.21</td><td class="n">214.24</td><td class="n">246.90</td><td class="n">291.32</td></tr>
+          <tr class="row-base"><th scope="row">7.28% <span class="star">base</span></th><td class="n">151.05</td><td class="n">166.86</td><td class="n cell-base">186.36</td><td class="n">211.04</td><td class="n">243.24</td></tr>
+          <tr><th scope="row">7.78%</th><td class="n">135.85</td><td class="n">148.74</td><td class="n">164.33</td><td class="n">183.57</td><td class="n">207.90</td></tr>
+          <tr><th scope="row">8.28%</th><td class="n">123.07</td><td class="n">133.76</td><td class="n">146.47</td><td class="n">161.85</td><td class="n">180.82</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="doc-note">The grid is computed without rounding the intermediate steps, so its base case reads $128.10 where the bridge above, built from rounded figures, reads $128.16. The difference is rounding only.</p>
+    <div class="paper-scroll">
+      <table class="doc-table">
+        <caption>Growth paths at a 7.28% WACC and 3.0% terminal growth.</caption>
+        <thead><tr><th scope="col">Case</th><th scope="col">2027 to 2030 growth</th><th scope="col" class="n">Value per share</th><th scope="col" class="n">Versus $199.17</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Bear</th><td>3.8%, tapering to 3.0%</td><td class="n">$167.67</td><td class="n down">&minus;16%</td></tr>
+          <tr class="row-base"><th scope="row">Base</th><td>7.9%, tapering to 4.0%</td><td class="n">$186.36</td><td class="n down">&minus;6%</td></tr>
+          <tr><th scope="row">Bull</th><td>11.0%, tapering to 5.0%</td><td class="n">$202.27</td><td class="n up">+2%</td></tr>
+        </tbody>
+      </table>
+    </div>
   </section>
 
   <!-- RELATIVE VALUATION -->
   <section class="doc-sec">
     <h2 class="doc-h2">Relative valuation</h2>
-    <p>EV/EBITDA is the better of the two relative checks here because it is less affected by differences in capital structure, tax rates and non cash amortization. Boeing is excluded from both multiples because negative earnings and EBITDA make the ratios meaningless.</p>
+    <p>The 2024 memo compared RTX only with defense primes. That understates it: Collins Aerospace and Pratt and Whitney make RTX about half commercial aerospace, and 52% of its $340 billion backlog is commercial. This update keeps the defense peers and adds three commercial aerospace peers, then blends the two group medians by the backlog mix.</p>
     <div class="paper-scroll">
       <table class="doc-table">
-        <caption>Comparable companies, fiscal third quarter 2024 quarter end. Source: paper, Appendix E.</caption>
-        <thead><tr><th scope="col">Company</th><th scope="col" class="n">Market cap, $bn</th><th scope="col" class="n">Enterprise value, $bn</th><th scope="col" class="n">EV/EBITDA, TTM</th><th scope="col" class="n">P/E, TTM</th></tr></thead>
+        <caption>Comparable companies, December 1, 2026. Source: Yahoo Finance. Safran in euros.</caption>
+        <thead><tr><th scope="col">Company</th><th scope="col">Group</th><th scope="col" class="n">Market cap, bn</th><th scope="col" class="n">EV, bn</th><th scope="col" class="n">Forward P/E</th><th scope="col" class="n">EV/EBITDA, TTM</th></tr></thead>
         <tbody>
-          <tr><th scope="row">RTX</th><td class="n">160.9</td><td class="n">200.2</td><td class="n">16.05</td><td class="n">34.11</td></tr>
-          <tr><th scope="row">Lockheed Martin</th><td class="n">138.8</td><td class="n">155.5</td><td class="n">15.30</td><td class="n">20.80</td></tr>
-          <tr><th scope="row">General Dynamics</th><td class="n">82.3</td><td class="n">92.1</td><td class="n">17.05</td><td class="n">22.63</td></tr>
-          <tr><th scope="row">Northrop Grumman</th><td class="n">77.2</td><td class="n">91.8</td><td class="n">20.59</td><td class="n">32.52</td></tr>
-          <tr><th scope="row">Boeing</th><td class="n">n/m</td><td class="n">n/m</td><td class="n">n/m</td><td class="n">n/m</td></tr>
-          <tr class="row-total"><th scope="row">Peer median, excluding RTX</th><td class="n"></td><td class="n"></td><td class="n">17.05</td><td class="n">22.63</td></tr>
+          <tr><th scope="row">RTX</th><td>Subject</td><td class="n">268.8</td><td class="n">300.0</td><td class="n">24.61</td><td class="n">17.69</td></tr>
+          <tr><th scope="row">Lockheed Martin</th><td>Defense</td><td class="n">140.2</td><td class="n">155.6</td><td class="n">18.20</td><td class="n">15.78</td></tr>
+          <tr><th scope="row">General Dynamics</th><td>Defense</td><td class="n">98.2</td><td class="n">102.6</td><td class="n">19.17</td><td class="n">15.05</td></tr>
+          <tr><th scope="row">Northrop Grumman</th><td>Defense</td><td class="n">79.6</td><td class="n">93.0</td><td class="n">18.70</td><td class="n">12.72</td></tr>
+          <tr><th scope="row">GE Aerospace</th><td>Commercial</td><td class="n">343.6</td><td class="n">353.8</td><td class="n">35.75</td><td class="n">30.46</td></tr>
+          <tr><th scope="row">Howmet Aerospace</th><td>Commercial</td><td class="n">88.5</td><td class="n">92.1</td><td class="n">33.48</td><td class="n">30.13</td></tr>
+          <tr><th scope="row">Safran</th><td>Commercial</td><td class="n">&euro;123.9</td><td class="n">&euro;125.2</td><td class="n">23.94</td><td class="n">20.44</td></tr>
+          <tr class="row-rule"><th scope="row">Defense median</th><td></td><td class="n"></td><td class="n"></td><td class="n">18.70</td><td class="n">15.05</td></tr>
+          <tr><th scope="row">Commercial median</th><td></td><td class="n"></td><td class="n"></td><td class="n">33.48</td><td class="n">30.13</td></tr>
+          <tr class="row-total"><th scope="row">Blended, 52% commercial</th><td></td><td class="n"></td><td class="n"></td><td class="n">26.35</td><td class="n">22.86</td></tr>
         </tbody>
       </table>
     </div>
-    <p class="doc-note">Trailing GAAP earnings understate run rate profitability here, because they absorb the 2024 legal settlements, the Raytheon contract termination charge and acquisition related amortization. On the raised 2024 adjusted EPS guidance midpoint of $5.54 the stock traded at about 22.0 times, roughly in line with the peer median. A second note on the source data: Appendix A reports a trailing P/E of 34.50 from price divided by basic EPS, while the comparison table above reports 34.11 from the comparison data source. Both figures are in the paper.</p>
+    <p class="doc-note">The blended EV/EBITDA value of $260 is shown but left out of the range. GE Aerospace and Howmet earn about 30 times EBITDA as pure commercial aerospace businesses with higher margins, and RTX has not earned that premium. The defense only values ($151 and $163) are the 2024 method, kept here so the change in method is visible rather than hidden.</p>
   </section>
 
+  <!-- 2024 FINANCIAL COMPARISON -->
   <!-- FINANCIAL COMPARISON -->
   <section class="doc-sec">
-    <h2 class="doc-h2">Financial statement comparison</h2>
+    <h2 class="doc-h2">Financial statement comparison, 2024 paper</h2>
+    <p>Kept from the original paper as the 2024 baseline. These figures are as of 2024 and are not updated.</p>
     <div class="paper-scroll">
       <table class="doc-table">
         <caption>RTX against Boeing and Lockheed Martin. Source: paper, Financial Statement Analysis.</caption>
@@ -260,13 +299,45 @@
       </div>
       <p class="rev-arrow" aria-hidden="true">&#8594;</p>
       <div>
-        <p class="rev-k">Revised, 2026 audit</p>
-        <p class="rev-v">$128</p>
-        <p class="rev-n">About 5% implied upside</p>
+        <p class="rev-k">2026 audit</p>
+        <p class="rev-v rev-old">$128</p>
+        <p class="rev-n">About 5% upside, 2024 price</p>
+      </div>
+      <p class="rev-arrow" aria-hidden="true">&#8594;</p>
+      <div>
+        <p class="rev-k">December 2026 update</p>
+        <p class="rev-v">$186</p>
+        <p class="rev-n">About 6% below the Dec 1 price</p>
       </div>
     </div>
-    <p>In 2026 I audited the original Fall 2024 model with the help of an AI assistant and rebuilt the valuation. Every change is listed so a reader can see exactly what moved and why. The two that did most of the work are the first two.</p>
 
+    <p class="rev-h">December 2026 update</p>
+    <p>The model was rolled forward to current data and tested before publishing. The first pass gave $160 per share, 20% below the market. A gap that large usually means the model is missing something, so I looked for it before calling the stock expensive. Three changes did the work.</p>
+    <ol class="revlist">
+      <li>
+        <p class="rev-h">Normalized cash flow</p>
+        <p>Added back about $1.49 billion of powder metal compensation and removed a $0.3 billion one off tariff recovery. This raised the base case from $160 to $183.</p>
+      </li>
+      <li>
+        <p class="rev-h">Verified inputs and a fuller equity bridge</p>
+        <p>Every quarterly cash flow was checked against RTX's releases, and the bridge now subtracts pension obligations, noncontrolling interest and remaining compensation, not only net debt. Diluted shares replace basic. Net effect, $183 to $186.</p>
+      </li>
+      <li>
+        <p class="rev-h">Peers that match the business</p>
+        <p>Added GE Aerospace, Howmet and Safran to the defense peers and blended by backlog mix. On defense peers alone, the multiples gave $151 to $163.</p>
+      </li>
+      <li>
+        <p class="rev-h">Inputs refreshed</p>
+        <p>Price, Treasury yield, equity risk premium, beta, cost of debt, tax rate, capital weights and the growth path, with 2027 anchored on analyst consensus. Terminal growth was kept at 3.0% so the method stayed comparable.</p>
+      </li>
+      <li>
+        <p class="rev-h">Conclusion</p>
+        <p>Moved from modestly undervalued ($125 to $133 against $122.14 in 2024) to fairly valued ($186 to $213 against $199.17).</p>
+      </li>
+    </ol>
+
+    <p class="rev-h">2026 audit of the Fall 2024 model</p>
+    <p>In 2026 I audited the original Fall 2024 model with the help of an AI assistant and rebuilt the valuation. Every change is listed so a reader can see exactly what moved and why. The two that did most of the work are the first two.</p>
     <ol class="revlist">
       <li>
         <p class="rev-h">Discount rate</p>
@@ -310,15 +381,17 @@
   <!-- RISKS AND WHAT WOULD CHANGE MY MIND -->
   <section class="doc-sec">
     <h2 class="doc-h2">The case against</h2>
-    <p>Stated plainly rather than only the bull case. The valuation is sensitive to near term growth assumptions that may not materialize if commercial aerospace deliveries or defense budgets disappoint. RTX carries real interest rate and execution risk on Pratt and Whitney's engine issues. The regulatory and export control matters could recur: RTX was fined $200 million in 2024 for export compliance violations. The sensitivity grid above is there to make that uncertainty explicit rather than implying a single confident price target.</p>
+    <p>Stated plainly. The terminal value is 85% of the answer, so a half point on the WACC or on terminal growth moves the value by $20 to $28. The normalization assumes powder metal payments keep falling as management guides; if more engines need early inspection, they will not. Commercial aerospace demand drives half the backlog and is cyclical. Defense budgets can flatten. Tariffs have already cost RTX and could again. The commercial peer blend could also flatter RTX if its margins never close the gap with GE Aerospace and Howmet.</p>
+    <p>The case for the market price is a record $340 billion backlog, 10% sales growth in 2026, and a 2027 cash tailwind of about $500 million as compensation payments fall.</p>
 
     <div class="mind">
       <p class="mind-k">What would change my mind</p>
-      <p>The range rests on a 6.15% WACC, and the audit showed how far a wrong discount rate can move it: correcting a 1.22% equity risk premium took the DCF from $175 to $128 per share. A defensible WACC materially different from 6.15% would move the range again. At a 7.00% WACC with the same 3.0% terminal growth, the grid above gives $94.78 per share, well below the market price on the valuation date.</p>
+      <p>The market price implies a 7.0% WACC at 3.0% terminal growth, or 3.3% terminal growth at 7.28%. Both sit close to this model, which is why the call is fairly valued. Evidence that RTX deserves a lower discount rate or faster long run growth, such as margins at Collins and Pratt moving toward commercial aerospace peers, would make the stock look cheap. Powder metal payments that stop falling would make it look expensive.</p>
     </div>
 
     <p class="memo-links">
-      <a href="../rtx-valuation.pdf" target="_blank" rel="noopener">Full paper with all appendices (PDF)</a>
+      <a href="../rtx-valuation.pdf" target="_blank" rel="noopener">Original Fall 2024 paper (PDF)</a>
+      <a href="https://github.com/mejiba26/mejiba26.github.io/blob/main/scripts/rtx_dcf.py" target="_blank" rel="noopener">The model, scripts/rtx_dcf.py</a>
       <a class="go" href="../index.html#memos">Back to the desk</a>
     </p>
   </section>

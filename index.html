@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261201">
+<link rel="stylesheet" href="style.css?v=20261201b">
 </head>
 <body>
 
@@ -95,7 +95,7 @@
       <p class="guide-k">Featured work</p>
       <ul>
         <li><a href="#ecg"><span class="g-s">2nd place</span><span class="g-d">ECG patient matching model, Wake Forest Build&#8209;A&#8209;Thon</span><span class="g-t">See the model</span></a></li>
-        <li><a href="#rtx"><span class="g-s">$125 to $133</span><span class="g-d">RTX fair value range per share, from my equity memo</span><span class="g-t">Read the memo</span></a></li>
+        <li><a href="#rtx"><span class="g-s">$186 to $213</span><span class="g-d">RTX fair value range per share, from my equity memo, December 2026</span><span class="g-t">Read the memo</span></a></li>
         <li><a href="#portfolio"><span class="g-s">8.4% a yr</span><span class="g-d">A plain 60/40 after costs, Mar 2008 to Aug 2026 backtest</span><span class="g-t">See the backtest</span></a></li>
         <li><a href="#market"><span class="g-s">6 feeds</span><span class="g-d">Live market data, updated by scheduled scripts</span><span class="g-t">Open the desk</span></a></li>
       </ul>
@@ -184,40 +184,41 @@
       <div class="memo-main">
         <p class="memo-tag">Equity research <span class="sep">/</span> Large cap defense</p>
         <h3>RTX Corporation Equity Valuation</h3>
-        <p class="memo-meta">Fall 2024, revised 2026 <span class="sep">/</span> DCF, peer multiples, sensitivity grid</p>
+        <p class="memo-meta">Fall 2024, updated December 2026 <span class="sep">/</span> DCF, peer multiples, sensitivity grid</p>
 
-        <p class="project-field">Context</p>
-        <p>Independent equity research on a large cap defense contractor, built to answer one question: what is RTX actually worth per share?</p>
-        <p class="project-field">My role</p>
-        <p>Built a DCF at a 6.15% WACC with a sensitivity grid across WACC and terminal growth, then cross checked it against peer P/E and EV/EBITDA multiples (Lockheed Martin, General Dynamics, Northrop Grumman). Benchmarked RTX against Boeing and Lockheed Martin on profitability, liquidity, and leverage. RTX's 19.21% gross margin was the strongest in the peer set.</p>
-        <p class="project-field">Outcome</p>
-        <p>Fair value of $125 to $133 per share (DCF about $128, adjusted P/E about $125, EV/EBITDA about $133) vs. $122 at the time of analysis, so modestly undervalued. The $122 is the October 30, 2024 close from the original analysis, not a current price.</p>
-        <p class="project-field">What changed</p>
-        <p>Models built to be questioned, including my own. I used Claude to audit my original 2024 model and rebuilt it. The two biggest fixes: my discount rate rested on a 1.22% equity risk premium, and I subtracted total liabilities instead of net debt. My DCF estimate dropped from $175 to $128 per share, and every change is documented in a new Revision Notes appendix.</p>
+        <p class="memo-thesis">A DCF and peer multiples put RTX at $186 to $213 a share, and the $199 price sits inside that range. My first pass said 20% overvalued; it was missing $1.5 billion of one off engine compensation in the cash flow.</p>
+
+        <div class="scen" aria-label="DCF value per share in three cases">
+          <div><span class="scen-k">Bear</span><span class="scen-v">$168</span><span class="scen-d scen-dn">&minus;16%</span></div>
+          <div class="scen-base"><span class="scen-k">Base</span><span class="scen-v">$186</span><span class="scen-d scen-dn">&minus;6%</span></div>
+          <div><span class="scen-k">Bull</span><span class="scen-v">$202</span><span class="scen-d scen-up">+2%</span></div>
+        </div>
+        <p class="scen-cap">DCF per share on the low, average and high analyst growth paths at a 7.28% WACC, versus $199.17 on Dec 1, 2026. Analysis date, not a live price.</p>
 
         <div class="mind">
           <p class="mind-k">What would change my mind</p>
-          <p>The range rests on a 6.15% WACC, and the audit showed how far a wrong discount rate can move it: correcting a 1.22% equity risk premium took the DCF from $175 to $128 per share. A defensible WACC materially different from 6.15% would move the range again.</p>
+          <p>The price implies a 7.0% WACC against my 7.28%. Collins and Pratt margins closing on GE Aerospace would make RTX look cheap; engine compensation that stops falling would make it look expensive.</p>
         </div>
 
         <p class="memo-links">
           <a class="go" href="memos/rtx.html">Read the memo</a>
-          <a href="rtx-valuation.pdf" target="_blank" rel="noopener">Original paper (PDF)</a>
+          <a href="rtx-valuation.pdf" target="_blank" rel="noopener">Original 2024 paper (PDF)</a>
         </p>
       </div>
 
       <aside class="ratebox">
+        <p class="rate-call">Fairly valued</p>
         <p class="rate-k">Fair value range</p>
-        <p class="rate-v">$125 to $133</p>
-        <p class="rate-n">Versus $122 on Oct 30, 2024, the analysis date, not a current price</p>
+        <p class="rate-v">$186 to $213</p>
+        <p class="rate-n">Versus $199.17 on Dec 1, 2026, the analysis date</p>
         <dl class="rate-rows">
-          <div><dt>DCF</dt><dd>$128</dd></div>
-          <div><dt>Adjusted P/E</dt><dd>$125</dd></div>
-          <div><dt>EV/EBITDA</dt><dd>$133</dd></div>
-          <div><dt>WACC</dt><dd>6.15%</dd></div>
-          <div><dt>Gross margin</dt><dd>19.21%</dd></div>
+          <div><dt>DCF, base</dt><dd>$186</dd></div>
+          <div><dt>P/E, business mix peers</dt><dd>$213</dd></div>
+          <div><dt>P/E, defense peers only</dt><dd>$151</dd></div>
+          <div><dt>WACC</dt><dd>7.28%</dd></div>
+          <div><dt>Terminal growth</dt><dd>3.0%</dd></div>
         </dl>
-        <p class="rate-rev">Revision log: the DCF estimate fell from $175 to $128 after the 2026 audit.</p>
+        <p class="rate-rev">Revision log: $175 in 2024, $128 after the audit, $186 in the December 2026 update.</p>
       </aside>
     </article>
   </section>
@@ -555,7 +556,7 @@
   <!-- 05 METHODS -->
   <section id="methods" class="view methods wrap">
     <header class="sechd"><span class="secno">05</span><h2>Methods</h2></header>
-    <p class="section-lede">Every number on the Live Desk, and the portfolio model v2 figures, is produced by one of these files and committed to the repository. The RTX, ECG and moving average crossover figures come from the original projects and have no script listed here.</p>
+    <p class="section-lede">Every number on the Live Desk, and the portfolio model v2 figures, is produced by one of these files and committed to the repository. The ECG and moving average crossover figures come from the original projects and have no script listed here.</p>
 
     <ol class="methodlist">
       <li>
@@ -602,6 +603,11 @@
         <p class="me-h">Offline tests</p>
         <p class="me-d">Synthetic prices, run offline. They check that a rerun changes nothing, that a run split across days equals one continuous run, and that no forecast uses later data.</p>
         <p class="me-f"><a href="https://github.com/mejiba26/mejiba26.github.io/blob/main/scripts/dev/test_update_vol.py" target="_blank" rel="noopener">test_update_vol.py</a> <a href="https://github.com/mejiba26/mejiba26.github.io/blob/main/scripts/dev/test_paper_trade.py" target="_blank" rel="noopener">test_paper_trade.py</a> <a href="https://github.com/mejiba26/mejiba26.github.io/blob/main/scripts/dev/test_update_market.py" target="_blank" rel="noopener">test_update_market.py</a> <a href="https://github.com/mejiba26/mejiba26.github.io/blob/main/scripts/dev/test_update_spotlight.py" target="_blank" rel="noopener">test_update_spotlight.py</a> <a href="https://github.com/mejiba26/mejiba26.github.io/blob/main/scripts/dev/test_portfolio_model.py" target="_blank" rel="noopener">test_portfolio_model.py</a></p>
+      </li>
+      <li>
+        <p class="me-h">RTX valuation model</p>
+        <p class="me-d">The free cash flow model, peer multiples and sensitivity grid behind the December 2026 RTX memo. Inputs are written into the file with their sources, and it runs offline.</p>
+        <p class="me-f"><a href="https://github.com/mejiba26/mejiba26.github.io/blob/main/scripts/rtx_dcf.py" target="_blank" rel="noopener">scripts/rtx_dcf.py</a> <a href="memos/rtx.html">memos/rtx.html</a></p>
       </li>
     </ol>
 
