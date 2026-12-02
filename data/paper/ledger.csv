@@ -5,3 +5,6 @@ date,portfolio,ticker,side,price,shares,cost,reason
 2026-11-25,medium,RTX,BUY,193.09,95,18.34,entry
 2026-11-25,high,LMT,BUY,582.92,57,33.23,entry
 2026-11-25,high,RTX,BUY,193.09,191,36.88,entry
+2026-12-01,safe,LMT,DIV,3.6,14,0.0,dividend
+2026-12-01,medium,LMT,DIV,3.6,28,0.0,dividend
+2026-12-01,high,LMT,DIV,3.6,57,0.0,dividend
