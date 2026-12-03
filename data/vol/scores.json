@@ -1,8 +1,8 @@
 {
  "version": 1,
  "start_date": "2026-11-23",
- "as_of": "2026-12-01",
- "generated_utc": "2026-12-02T18:08:22Z",
+ "as_of": "2026-12-03",
+ "generated_utc": "2026-12-03T22:03:56Z",
  "source": "Yahoo Finance via yfinance, raw daily High and Low",
  "target": "ln(High / Low) of the next trading day",
  "tickers": [
@@ -34,163 +34,163 @@
  "dm_days": 250,
  "dm_alpha": 0.0125,
  "latest": {
-  "forecast_for_date": "2026-12-02",
-  "generated_utc": "2026-12-02T18:08:22Z",
+  "forecast_for_date": "2026-12-04",
+  "generated_utc": "2026-12-03T22:03:56Z",
   "rows": [
    {
     "ticker": "SPY",
     "model": "naive",
-    "median": 0.009157,
-    "p10": 0.001903,
-    "p90": 0.016345,
-    "status": "late"
+    "median": 0.010431,
+    "p10": 0.003199,
+    "p90": 0.017641,
+    "status": "ok"
    },
    {
     "ticker": "SPY",
     "model": "roll22",
-    "median": 0.017144,
-    "p10": 0.012332,
-    "p90": 0.025482,
-    "status": "late"
+    "median": 0.0165,
+    "p10": 0.011602,
+    "p90": 0.024838,
+    "status": "ok"
    },
    {
     "ticker": "SPY",
     "model": "ewma",
-    "median": 0.014308,
-    "p10": 0.009897,
-    "p90": 0.022541,
-    "status": "late"
+    "median": 0.013493,
+    "p10": 0.009051,
+    "p90": 0.021725,
+    "status": "ok"
    },
    {
     "ticker": "SPY",
     "model": "har",
-    "median": 0.011751,
-    "p10": 0.007167,
-    "p90": 0.018717,
-    "status": "late"
+    "median": 0.010126,
+    "p10": 0.005496,
+    "p90": 0.017092,
+    "status": "ok"
    },
    {
     "ticker": "QQQ",
     "model": "naive",
-    "median": 0.017218,
-    "p10": 0.00836,
-    "p90": 0.026669,
-    "status": "late"
+    "median": 0.017916,
+    "p10": 0.009058,
+    "p90": 0.027367,
+    "status": "ok"
    },
    {
     "ticker": "QQQ",
     "model": "roll22",
-    "median": 0.024948,
-    "p10": 0.018522,
-    "p90": 0.034785,
-    "status": "late"
+    "median": 0.024028,
+    "p10": 0.017586,
+    "p90": 0.033865,
+    "status": "ok"
    },
    {
     "ticker": "QQQ",
     "model": "ewma",
-    "median": 0.021482,
-    "p10": 0.015886,
-    "p90": 0.031384,
-    "status": "late"
+    "median": 0.020545,
+    "p10": 0.014935,
+    "p90": 0.030447,
+    "status": "ok"
    },
    {
     "ticker": "QQQ",
     "model": "har",
-    "median": 0.020012,
-    "p10": 0.014544,
-    "p90": 0.029252,
-    "status": "late"
+    "median": 0.016918,
+    "p10": 0.01128,
+    "p90": 0.026132,
+    "status": "ok"
    },
    {
     "ticker": "ITA",
     "model": "naive",
-    "median": 0.015607,
-    "p10": 0.00444,
-    "p90": 0.027419,
-    "status": "late"
+    "median": 0.01922,
+    "p10": 0.007941,
+    "p90": 0.03092,
+    "status": "ok"
    },
    {
     "ticker": "ITA",
     "model": "roll22",
-    "median": 0.024461,
-    "p10": 0.016918,
-    "p90": 0.03543,
-    "status": "late"
+    "median": 0.02386,
+    "p10": 0.016339,
+    "p90": 0.034851,
+    "status": "ok"
    },
    {
     "ticker": "ITA",
     "model": "ewma",
-    "median": 0.021526,
-    "p10": 0.014218,
-    "p90": 0.032687,
-    "status": "late"
+    "median": 0.021092,
+    "p10": 0.013793,
+    "p90": 0.032262,
+    "status": "ok"
    },
    {
     "ticker": "ITA",
     "model": "har",
-    "median": 0.018331,
-    "p10": 0.011341,
-    "p90": 0.029657,
-    "status": "late"
+    "median": 0.017494,
+    "p10": 0.010447,
+    "p90": 0.028763,
+    "status": "ok"
    },
    {
     "ticker": "XLE",
     "model": "naive",
-    "median": 0.014981,
-    "p10": 0.005269,
-    "p90": 0.026467,
-    "status": "late"
+    "median": 0.01219,
+    "p10": 0.002478,
+    "p90": 0.0235,
+    "status": "ok"
    },
    {
     "ticker": "XLE",
     "model": "roll22",
-    "median": 0.021062,
-    "p10": 0.014507,
-    "p90": 0.032598,
-    "status": "late"
+    "median": 0.020258,
+    "p10": 0.013693,
+    "p90": 0.031773,
+    "status": "ok"
    },
    {
     "ticker": "XLE",
     "model": "ewma",
-    "median": 0.018639,
-    "p10": 0.012409,
-    "p90": 0.030407,
-    "status": "late"
+    "median": 0.017622,
+    "p10": 0.011404,
+    "p90": 0.029349,
+    "status": "ok"
    },
    {
     "ticker": "XLE",
     "model": "har",
-    "median": 0.015939,
-    "p10": 0.009757,
-    "p90": 0.026741,
-    "status": "late"
+    "median": 0.012997,
+    "p10": 0.006857,
+    "p90": 0.023603,
+    "status": "ok"
    }
   ]
  },
  "counts": {
   "SPY": {
    "graded": 6,
-   "late": 1,
+   "late": 2,
    "void": 0,
-   "pending": 0
+   "pending": 1
   },
   "QQQ": {
    "graded": 6,
-   "late": 1,
+   "late": 2,
    "void": 0,
-   "pending": 0
+   "pending": 1
   },
   "ITA": {
    "graded": 6,
-   "late": 1,
+   "late": 2,
    "void": 0,
-   "pending": 0
+   "pending": 1
   },
   "XLE": {
    "graded": 6,
-   "late": 1,
+   "late": 2,
    "void": 0,
-   "pending": 0
+   "pending": 1
   }
  },
  "scores": {
