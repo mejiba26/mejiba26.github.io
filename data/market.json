@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-11-26",
-  "generated_utc": "2026-11-26T23:18:25Z",
+  "as_of": "2026-12-03",
+  "generated_utc": "2026-12-04T08:41:03Z",
   "source": "Federal Reserve target range via FRED (DFEDTARU, DFEDTARL)",
   "fed": {
     "lower": 3.75,
