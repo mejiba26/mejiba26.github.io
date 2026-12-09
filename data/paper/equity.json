@@ -1,8 +1,8 @@
 {
  "test": false,
  "source": "Yahoo Finance via yfinance, raw prices",
- "as_of": "2026-12-07",
- "generated_utc": "2026-12-08T07:52:34Z",
+ "as_of": "2026-12-08",
+ "generated_utc": "2026-12-09T07:08:17Z",
  "start_date": "2026-11-16",
  "portfolios": [
   "safe",
@@ -149,6 +149,15 @@
    "ITA": 101451.35,
    "SPY": 96099.51,
    "EQW": 100060.67
+  },
+  {
+   "date": "2026-12-08",
+   "safe": 101087.92,
+   "medium": 102186.16,
+   "high": 104425.72,
+   "ITA": 102241.07,
+   "SPY": 96528.61,
+   "EQW": 100634.42
   }
  ]
 }
