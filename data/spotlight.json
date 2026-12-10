@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-08",
-  "generated_utc": "2026-12-09T07:12:49Z",
+  "as_of": "2026-12-09",
+  "generated_utc": "2026-12-10T10:50:43Z",
   "source": "Yahoo Finance via yfinance, unadjusted closes (price return)",
   "month": "2026-11",
   "start_date": "2026-10-30",
@@ -11,8 +11,8 @@
     "start": 755.72,
     "end": 732.92,
     "month_ret": -3.02,
-    "now": 724.36,
-    "since": -1.17
+    "now": 724.75,
+    "since": -1.11
   },
   "spotlight_stock": {
     "ticker": "NVDA",
@@ -22,8 +22,8 @@
     "end": 152.55,
     "month_ret": -25.45,
     "excess": -22.43,
-    "now": 129.86,
-    "since": -14.87,
+    "now": 132.82,
+    "since": -12.93,
     "why": "Long dated cash flows make valuations sensitive to the discount rate, and a large share of revenue is earned abroad, so a stronger dollar can weigh on reported sales.",
     "drivers": [
       {
@@ -32,9 +32,9 @@
         "unit": "bp",
         "start": 4.929,
         "end": 4.923,
-        "now": 5.004,
+        "now": 4.937,
         "month_chg": -1,
-        "since_chg": 8
+        "since_chg": 1
       },
       {
         "key": "usd",
@@ -42,9 +42,9 @@
         "unit": "pct",
         "start": 101.88,
         "end": 104.39,
-        "now": 104.854,
+        "now": 104.764,
         "month_chg": 2.46,
-        "since_chg": 0.44
+        "since_chg": 0.36
       }
     ]
   },
@@ -56,8 +56,8 @@
     "end": 109.26,
     "month_ret": 9.37,
     "excess": 12.39,
-    "now": 111.77,
-    "since": 2.3,
+    "now": 111.34,
+    "since": 1.9,
     "why": "Advertising spend follows the business cycle, so growth scares tend to hit it, and growth style valuations are sensitive to interest rates.",
     "drivers": [
       {
@@ -66,9 +66,9 @@
         "unit": "bp",
         "start": 4.929,
         "end": 4.923,
-        "now": 5.004,
+        "now": 4.937,
         "month_chg": -1,
-        "since_chg": 8
+        "since_chg": 1
       },
       {
         "key": "vix",
@@ -76,9 +76,9 @@
         "unit": "pct",
         "start": 19.42,
         "end": 21.96,
-        "now": 21.83,
+        "now": 21.38,
         "month_chg": 13.08,
-        "since_chg": -0.59
+        "since_chg": -2.64
       }
     ]
   },
@@ -91,8 +91,8 @@
       "end": 331.7,
       "month_ret": 9.91,
       "excess": 12.93,
-      "now": 334.71,
-      "since": 0.91
+      "now": 346.12,
+      "since": 4.35
     },
     {
       "ticker": "HD",
@@ -102,8 +102,8 @@
       "end": 355.29,
       "month_ret": 7.93,
       "excess": 10.95,
-      "now": 348.43,
-      "since": -1.93
+      "now": 350.62,
+      "since": -1.31
     },
     {
       "ticker": "AMZN",
@@ -113,8 +113,8 @@
       "end": 258.74,
       "month_ret": 7.65,
       "excess": 10.67,
-      "now": 259.43,
-      "since": 0.27
+      "now": 257.55,
+      "since": -0.46
     },
     {
       "ticker": "PG",
@@ -124,8 +124,8 @@
       "end": 172.96,
       "month_ret": 7.05,
       "excess": 10.07,
-      "now": 177.08,
-      "since": 2.38
+      "now": 176.53,
+      "since": 2.06
     },
     {
       "ticker": "GOOGL",
@@ -135,8 +135,8 @@
       "end": 295.16,
       "month_ret": 5.47,
       "excess": 8.49,
-      "now": 284.55,
-      "since": -3.59
+      "now": 282.54,
+      "since": -4.28
     },
     {
       "ticker": "WMT",
@@ -146,8 +146,8 @@
       "end": 130.03,
       "month_ret": 5.28,
       "excess": 8.3,
-      "now": 126.31,
-      "since": -2.86
+      "now": 126.22,
+      "since": -2.93
     },
     {
       "ticker": "META",
@@ -157,8 +157,8 @@
       "end": 633.47,
       "month_ret": 3.0,
       "excess": 6.02,
-      "now": 660.62,
-      "since": 4.29
+      "now": 651.17,
+      "since": 2.79
     },
     {
       "ticker": "AAPL",
@@ -168,8 +168,8 @@
       "end": 354.0,
       "month_ret": 2.72,
       "excess": 5.74,
-      "now": 354.05,
-      "since": 0.01
+      "now": 352.27,
+      "since": -0.49
     },
     {
       "ticker": "NOC",
@@ -179,8 +179,8 @@
       "end": 558.59,
       "month_ret": 0.19,
       "excess": 3.21,
-      "now": 573.85,
-      "since": 2.73
+      "now": 572.13,
+      "since": 2.42
     },
     {
       "ticker": "RTX",
@@ -190,8 +190,8 @@
       "end": 199.02,
       "month_ret": -0.39,
       "excess": 2.63,
-      "now": 203.59,
-      "since": 2.3
+      "now": 205.62,
+      "since": 3.32
     },
     {
       "ticker": "LLY",
@@ -201,8 +201,8 @@
       "end": 1394.32,
       "month_ret": -1.64,
       "excess": 1.38,
-      "now": 1424.1,
-      "since": 2.14
+      "now": 1407.69,
+      "since": 0.96
     },
     {
       "ticker": "GD",
@@ -212,8 +212,8 @@
       "end": 363.08,
       "month_ret": -2.55,
       "excess": 0.47,
-      "now": 376.93,
-      "since": 3.81
+      "now": 379.42,
+      "since": 4.5
     },
     {
       "ticker": "LMT",
@@ -223,8 +223,8 @@
       "end": 610.65,
       "month_ret": -4.13,
       "excess": -1.11,
-      "now": 623.01,
-      "since": 2.02
+      "now": 621.81,
+      "since": 1.83
     },
     {
       "ticker": "JPM",
@@ -234,8 +234,8 @@
       "end": 322.31,
       "month_ret": -4.37,
       "excess": -1.35,
-      "now": 311.53,
-      "since": -3.34
+      "now": 312.69,
+      "since": -2.98
     },
     {
       "ticker": "MSFT",
@@ -245,8 +245,8 @@
       "end": 487.2,
       "month_ret": -6.65,
       "excess": -3.63,
-      "now": 476.88,
-      "since": -2.12
+      "now": 457.89,
+      "since": -6.02
     },
     {
       "ticker": "CAT",
@@ -256,8 +256,8 @@
       "end": 572.28,
       "month_ret": -8.1,
       "excess": -5.08,
-      "now": 563.4,
-      "since": -1.55
+      "now": 574.87,
+      "since": 0.45
     },
     {
       "ticker": "CVX",
@@ -267,8 +267,8 @@
       "end": 211.99,
       "month_ret": -9.99,
       "excess": -6.97,
-      "now": 212.45,
-      "since": 0.22
+      "now": 212.37,
+      "since": 0.18
     },
     {
       "ticker": "UNH",
@@ -278,8 +278,8 @@
       "end": 355.13,
       "month_ret": -12.74,
       "excess": -9.72,
-      "now": 361.58,
-      "since": 1.82
+      "now": 359.68,
+      "since": 1.28
     },
     {
       "ticker": "XOM",
@@ -289,8 +289,8 @@
       "end": 161.5,
       "month_ret": -13.75,
       "excess": -10.73,
-      "now": 162.74,
-      "since": 0.77
+      "now": 163.31,
+      "since": 1.12
     },
     {
       "ticker": "NVDA",
@@ -300,8 +300,8 @@
       "end": 152.55,
       "month_ret": -25.45,
       "excess": -22.43,
-      "now": 129.86,
-      "since": -14.87
+      "now": 132.82,
+      "since": -12.93
     }
   ],
   "sectors": [
@@ -313,8 +313,8 @@
       "end": 109.26,
       "month_ret": 9.37,
       "excess": 12.39,
-      "now": 111.77,
-      "since": 2.3
+      "now": 111.34,
+      "since": 1.9
     },
     {
       "ticker": "XLY",
@@ -324,8 +324,8 @@
       "end": 120.29,
       "month_ret": 4.26,
       "excess": 7.28,
-      "now": 117.19,
-      "since": -2.58
+      "now": 116.71,
+      "since": -2.98
     },
     {
       "ticker": "XLP",
@@ -335,8 +335,8 @@
       "end": 91.21,
       "month_ret": 2.0,
       "excess": 5.02,
-      "now": 91.98,
-      "since": 0.84
+      "now": 91.39,
+      "since": 0.2
     },
     {
       "ticker": "XLRE",
@@ -346,8 +346,8 @@
       "end": 43.69,
       "month_ret": 1.2,
       "excess": 4.22,
-      "now": 44.07,
-      "since": 0.87
+      "now": 44.2,
+      "since": 1.17
     },
     {
       "ticker": "XLF",
@@ -357,8 +357,8 @@
       "end": 56.87,
       "month_ret": 0.64,
       "excess": 3.66,
-      "now": 56.37,
-      "since": -0.88
+      "now": 56.2,
+      "since": -1.18
     },
     {
       "ticker": "XLU",
@@ -379,8 +379,8 @@
       "end": 166.95,
       "month_ret": -0.27,
       "excess": 2.75,
-      "now": 166.77,
-      "since": -0.11
+      "now": 168.58,
+      "since": 0.98
     },
     {
       "ticker": "XLV",
@@ -390,8 +390,8 @@
       "end": 183.3,
       "month_ret": -0.85,
       "excess": 2.17,
-      "now": 185.1,
-      "since": 0.98
+      "now": 183.81,
+      "since": 0.28
     },
     {
       "ticker": "XLB",
@@ -401,8 +401,8 @@
       "end": 51.84,
       "month_ret": -1.71,
       "excess": 1.31,
-      "now": 51.13,
-      "since": -1.37
+      "now": 51.78,
+      "since": -0.12
     },
     {
       "ticker": "XLK",
@@ -412,8 +412,8 @@
       "end": 161.85,
       "month_ret": -9.84,
       "excess": -6.82,
-      "now": 159.55,
-      "since": -1.42
+      "now": 160.87,
+      "since": -0.61
     },
     {
       "ticker": "XLE",
@@ -423,8 +423,8 @@
       "end": 62.22,
       "month_ret": -11.14,
       "excess": -8.12,
-      "now": 62.66,
-      "since": 0.71
+      "now": 62.82,
+      "since": 0.96
     }
   ]
 }
