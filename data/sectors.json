@@ -1,92 +1,92 @@
 {
-  "as_of": "2026-12-15",
-  "generated_utc": "2026-12-15T16:06:13Z",
+  "as_of": "2026-12-14",
+  "generated_utc": "2026-12-16T09:54:14Z",
   "source": "Yahoo Finance via yfinance, adjusted closes (total return)",
   "sorted_by": "r3m",
   "benchmark": {
     "ticker": "SPY",
     "name": "S&P 500",
-    "r1m": -7.96,
+    "r1m": -7.88,
     "r3m": -7.69,
-    "ytd": 2.62
+    "ytd": 3.07
   },
   "sectors": [
     {
       "ticker": "XLP",
       "name": "Consumer Staples",
-      "r1m": -4.05,
-      "r3m": 7.04,
-      "ytd": 16.27
+      "r1m": -2.21,
+      "r3m": 7.05,
+      "ytd": 16.85
     },
     {
       "ticker": "XLV",
       "name": "Health Care",
-      "r1m": -6.61,
-      "r3m": 5.53,
-      "ytd": 15.35
+      "r1m": -5.02,
+      "r3m": 6.81,
+      "ytd": 16.67
     },
     {
       "ticker": "XLY",
       "name": "Consumer Discretionary",
-      "r1m": -4.24,
-      "r3m": 4.5,
-      "ytd": -3.19
-    },
-    {
-      "ticker": "XLRE",
-      "name": "Real Estate",
-      "r1m": -1.48,
-      "r3m": 2.97,
-      "ytd": 10.95
+      "r1m": -4.18,
+      "r3m": 4.33,
+      "ytd": -2.73
     },
     {
       "ticker": "XLU",
       "name": "Utilities",
-      "r1m": -4.19,
-      "r3m": 2.87,
-      "ytd": 0.9
+      "r1m": -3.79,
+      "r3m": 2.76,
+      "ytd": 0.8
+    },
+    {
+      "ticker": "XLRE",
+      "name": "Real Estate",
+      "r1m": -1.85,
+      "r3m": 1.94,
+      "ytd": 10.51
     },
     {
       "ticker": "XLB",
       "name": "Materials",
-      "r1m": -6.95,
-      "r3m": -3.05,
-      "ytd": 8.54
-    },
-    {
-      "ticker": "XLC",
-      "name": "Communication Services",
-      "r1m": 0.25,
-      "r3m": -3.26,
-      "ytd": -6.6
+      "r1m": -6.19,
+      "r3m": -2.77,
+      "ytd": 9.66
     },
     {
       "ticker": "XLI",
       "name": "Industrials",
-      "r1m": -4.5,
-      "r3m": -4.21,
-      "ytd": 4.74
+      "r1m": -4.3,
+      "r3m": -3.71,
+      "ytd": 5.37
+    },
+    {
+      "ticker": "XLC",
+      "name": "Communication Services",
+      "r1m": 1.2,
+      "r3m": -4.23,
+      "ytd": -6.69
     },
     {
       "ticker": "XLF",
       "name": "Financials",
-      "r1m": -9.71,
-      "r3m": -4.94,
-      "ytd": -2.09
+      "r1m": -7.82,
+      "r3m": -5.28,
+      "ytd": -0.83
     },
     {
       "ticker": "XLE",
       "name": "Energy",
-      "r1m": -11.38,
-      "r3m": -9.55,
-      "ytd": 31.32
+      "r1m": -9.4,
+      "r3m": -11.08,
+      "ytd": 32.93
     },
     {
       "ticker": "XLK",
       "name": "Technology",
-      "r1m": -9.97,
-      "r3m": -16.55,
-      "ytd": 6.87
+      "r1m": -11.84,
+      "r3m": -16.53,
+      "ytd": 6.79
     }
   ]
 }
