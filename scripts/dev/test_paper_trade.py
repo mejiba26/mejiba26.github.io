@@ -124,6 +124,39 @@ def test_live_run_halts_on_split_and_writes_nothing():
         assert s.snapshot() == before, "a halted run wrote files"
 
 
+def test_incomplete_last_bar_is_deferred_not_fatal():
+    # Yahoo can serve the newest bar with a blank field for one ticker. The live run should process
+    # through the day before, then pick the day up once the bar is complete, matching a clean run.
+    with tempfile.TemporaryDirectory() as d1, tempfile.TemporaryDirectory() as d2:
+        with Sim(Path(d1) / "paper") as clean:
+            clean.run_through(20)
+            ref = comparable(clean.out)
+        with Sim(Path(d2) / "paper") as s:
+            s.run_through(10)
+            good = s.px["Close"].loc[s.day(20), "ITA"]
+            s.px["Close"].loc[s.day(20), "ITA"] = np.nan
+            s.run_through(20)   # must not exit
+            assert json.loads((s.out / "state.json").read_text())["last_date"] == s.day(19).strftime("%Y-%m-%d"), \
+                "run should stop at the last complete day"
+            s.px["Close"].loc[s.day(20), "ITA"] = good   # Yahoo fills the bar in
+            s.run_through(20)
+            assert comparable(s.out) == ref, "deferring a bar changed the result versus a clean run"
+
+
+def test_gap_before_last_bar_still_halts():
+    with tempfile.TemporaryDirectory() as d, Sim(Path(d) / "paper") as s:
+        s.run_through(10)
+        before = s.snapshot()
+        s.px["Open"].loc[s.day(12), "XOM"] = np.nan   # a hole mid history, not the newest bar
+        try:
+            s.run_through(15)
+        except SystemExit as e:
+            assert "Missing price data" in str(e), e
+        else:
+            raise AssertionError("a gap before the last bar did not halt the run")
+        assert s.snapshot() == before, "a halted run wrote files"
+
+
 def test_replay_across_xle_split_does_not_halt():
     # The real XLE 2 for 1 split date, on synthetic prices. A replay is exempt from the guard.
     start = pd.Timestamp("2025-11-03")

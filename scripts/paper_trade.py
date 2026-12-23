@@ -345,6 +345,17 @@ def main():
             px = {k: v.iloc[:-1] for k, v in px.items()}
             divs = divs.iloc[:-1]
             splits = splits.iloc[:-1]
+        # Yahoo sometimes serves the newest bar with a blank Open/High/Low/Close for one ticker hours
+        # after the close. Leave such a trailing bar for the next run instead of failing; a gap anywhere
+        # earlier still halts in run(). Download mechanics only, not a rule.
+        while len(px["Close"]) and any(px[f].iloc[-1].isna().any() for f in px):
+            d = px["Close"].index[-1]
+            gaps = sorted({t for f in px for t in px[f].columns[px[f].iloc[-1].isna()]})
+            print(f"::warning::Incomplete price bar for {d.date()} (missing data for {', '.join(gaps)}). "
+                  f"Leaving that day for the next run.")
+            px = {k: v.iloc[:-1] for k, v in px.items()}
+            divs = divs.iloc[:-1]
+            splits = splits.iloc[:-1]
         meta = dict(test=False, source="Yahoo Finance via yfinance, raw prices")
 
     ledger, rows, notes = run(px, divs, splits, state, first, last, guard=not a.replay)
