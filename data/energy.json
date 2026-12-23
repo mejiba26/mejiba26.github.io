@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-11",
-  "generated_utc": "2026-12-16T23:20:41Z",
+  "as_of": "2026-12-18",
+  "generated_utc": "2026-12-23T21:41:01Z",
   "source": "U.S. Energy Information Administration, Open Data API v2",
   "note": "Weekly stocks and production from the Weekly Petroleum Status Report; prices are spot closes.",
   "percentile_note": "rank is the percentile of the current value within the trailing 5 years of that same series, ties counted at half weight. Derived metrics are ranked against their own history.",
@@ -9,45 +9,45 @@
       "series_id": "WCESTUS1",
       "name": "U.S. Ending Stocks excluding SPR of Crude Oil",
       "units": "thousand barrels",
-      "period": "2026-12-11",
-      "value": 422481.0,
-      "change": -2074.0,
+      "period": "2026-12-18",
+      "value": 423309.0,
+      "change": 828.0,
       "percentile": {
-        "rank": 35.4,
+        "rank": 37.4,
         "n": 261,
         "years": 5,
-        "window_start": "2021-12-17",
-        "window_end": "2026-12-11",
+        "window_start": "2021-12-24",
+        "window_end": "2026-12-18",
         "min": 404508.0,
         "median": 426698.0,
         "max": 481180.0
       },
       "five_year": {
-        "min": 418234,
-        "max": 443682,
-        "avg": 426184,
-        "vs_avg_pct": -0.9,
+        "min": 416779,
+        "max": 436568,
+        "avg": 423423,
+        "vs_avg_pct": -0.0,
         "in_band": true,
         "years": [
           {
-            "period": "2025-12-12",
-            "value": 424417
+            "period": "2025-12-19",
+            "value": 424822
           },
           {
-            "period": "2024-12-13",
-            "value": 421016
+            "period": "2024-12-20",
+            "value": 416779
           },
           {
-            "period": "2023-12-15",
-            "value": 443682
+            "period": "2023-12-22",
+            "value": 436568
           },
           {
-            "period": "2022-12-16",
-            "value": 418234
+            "period": "2022-12-23",
+            "value": 418952
           },
           {
-            "period": "2021-12-17",
-            "value": 423571
+            "period": "2021-12-24",
+            "value": 419995
           }
         ]
       }
@@ -56,15 +56,15 @@
       "series_id": "W_EPC0_SAX_YCUOK_MBBL",
       "name": "Cushing, OK Ending Stocks excluding SPR of Crude Oil",
       "units": "thousand barrels",
-      "period": "2026-12-11",
-      "value": 24234.0,
-      "change": -257.0,
+      "period": "2026-12-18",
+      "value": 25452.0,
+      "change": 1218.0,
       "percentile": {
-        "rank": 37.0,
+        "rank": 52.3,
         "n": 261,
         "years": 5,
-        "window_start": "2021-12-17",
-        "window_end": "2026-12-11",
+        "window_start": "2021-12-24",
+        "window_end": "2026-12-18",
         "min": 18599.0,
         "median": 25221.0,
         "max": 43244.0
@@ -74,15 +74,15 @@
       "series_id": "WDISTUS1",
       "name": "U.S. Ending Stocks of Distillate Fuel Oil",
       "units": "thousand barrels",
-      "period": "2026-12-11",
-      "value": 113340.0,
-      "change": 637.0,
+      "period": "2026-12-18",
+      "value": 115001.0,
+      "change": 1661.0,
       "percentile": {
-        "rank": 40.8,
+        "rank": 51.1,
         "n": 261,
         "years": 5,
-        "window_start": "2021-12-17",
-        "window_end": "2026-12-11",
+        "window_start": "2021-12-24",
+        "window_end": "2026-12-18",
         "min": 99259.0,
         "median": 114783.0,
         "max": 134753.0
@@ -90,19 +90,19 @@
       "days_of_cover": {
         "label": "Distillate days of cover",
         "units": "days",
-        "period": "2026-12-11",
-        "value": 29.8,
+        "period": "2026-12-18",
+        "value": 29.0,
         "percentile": {
-          "rank": 42.7,
+          "rank": 35.8,
           "n": 261,
           "years": 5,
-          "window_start": "2021-12-17",
-          "window_end": "2026-12-11",
+          "window_start": "2021-12-24",
+          "window_end": "2026-12-18",
           "min": 22.4,
-          "median": 30.2,
+          "median": 30.1,
           "max": 47.3
         },
-        "change": -6.0
+        "change": -0.7
       }
     }
   },
@@ -111,17 +111,17 @@
       "series_id": "WCRFPUS2",
       "name": "U.S. Field Production of Crude Oil",
       "units": "thousand barrels per day",
-      "period": "2026-12-11",
-      "value": 14202.0,
-      "change": -13.0,
+      "period": "2026-12-18",
+      "value": 14194.0,
+      "change": -8.0,
       "percentile": {
-        "rank": 99.4,
+        "rank": 99.0,
         "n": 261,
         "years": 5,
-        "window_start": "2021-12-17",
-        "window_end": "2026-12-11",
+        "window_start": "2021-12-24",
+        "window_end": "2026-12-18",
         "min": 11500.0,
-        "median": 13240.0,
+        "median": 13269.0,
         "max": 14215.0
       }
     }
@@ -131,17 +131,17 @@
       "series_id": "RWTC",
       "name": "Cushing, OK WTI Spot Price FOB",
       "units": "dollars per barrel",
-      "period": "2026-12-15",
-      "value": 77.73,
-      "change": -1.46,
+      "period": "2026-12-22",
+      "value": 86.64,
+      "change": 2.17,
       "percentile": {
-        "rank": 47.6,
+        "rank": 72.5,
         "n": 1248,
         "years": 5,
-        "window_start": "2021-12-15",
-        "window_end": "2026-12-15",
+        "window_start": "2021-12-22",
+        "window_end": "2026-12-22",
         "min": 55.44,
-        "median": 78.47,
+        "median": 78.57,
         "max": 123.64
       }
     },
@@ -149,17 +149,17 @@
       "series_id": "RBRTE",
       "name": "Europe Brent Spot Price FOB",
       "units": "dollars per barrel",
-      "period": "2026-12-15",
-      "value": 83.33,
-      "change": -0.95,
+      "period": "2026-12-22",
+      "value": 93.05,
+      "change": 1.04,
       "percentile": {
-        "rank": 52.1,
+        "rank": 74.6,
         "n": 1260,
         "years": 5,
-        "window_start": "2021-12-15",
-        "window_end": "2026-12-15",
+        "window_start": "2021-12-22",
+        "window_end": "2026-12-22",
         "min": 59.93,
-        "median": 82.54,
+        "median": 82.69,
         "max": 138.21
       }
     },
@@ -167,17 +167,17 @@
       "series_id": "EER_EPD2DXL0_PF4_Y35NY_DPG",
       "name": "New York Harbor Ultra-Low Sulfur No 2 Diesel Spot Price",
       "units": "dollars per gallon",
-      "period": "2026-12-15",
-      "value": 3.163,
-      "change": -0.024,
+      "period": "2026-12-22",
+      "value": 3.388,
+      "change": 0.054,
       "percentile": {
-        "rank": 65.0,
+        "rank": 71.4,
         "n": 1245,
         "years": 5,
-        "window_start": "2021-12-15",
-        "window_end": "2026-12-15",
+        "window_start": "2021-12-22",
+        "window_end": "2026-12-22",
         "min": 1.972,
-        "median": 2.701,
+        "median": 2.704,
         "max": 5.365
       }
     }
@@ -186,36 +186,36 @@
     "diesel_crack": {
       "label": "Diesel crack (ULSD - WTI)",
       "units": "dollars per barrel",
-      "period": "2026-12-15",
-      "value": 55.12,
+      "period": "2026-12-22",
+      "value": 55.66,
       "percentile": {
-        "rank": 71.5,
+        "rank": 71.8,
         "n": 1244,
         "years": 5,
-        "window_start": "2021-12-15",
-        "window_end": "2026-12-15",
+        "window_start": "2021-12-22",
+        "window_end": "2026-12-22",
         "min": 15.88,
-        "median": 38.78,
+        "median": 39.09,
         "max": 124.55
       },
-      "change": 0.45
+      "change": 0.1
     },
     "brent_wti": {
       "label": "Brent - WTI",
       "units": "dollars per barrel",
-      "period": "2026-12-15",
-      "value": 5.6,
+      "period": "2026-12-22",
+      "value": 6.41,
       "percentile": {
-        "rank": 68.3,
+        "rank": 76.0,
         "n": 1224,
         "years": 5,
-        "window_start": "2021-12-15",
-        "window_end": "2026-12-15",
+        "window_start": "2021-12-22",
+        "window_end": "2026-12-22",
         "min": -2.45,
-        "median": 4.59,
+        "median": 4.61,
         "max": 37.62
       },
-      "change": 0.51
+      "change": -1.13
     }
   }
 }
