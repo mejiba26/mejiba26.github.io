@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-24",
-  "generated_utc": "2026-12-25T02:47:00Z",
+  "generated_utc": "2026-12-26T02:39:43Z",
   "source": "Yahoo Finance via yfinance, unadjusted closes (price return)",
   "month": "2026-11",
   "start_date": "2026-10-30",
@@ -42,7 +42,7 @@
         "unit": "pct",
         "start": 101.88,
         "end": 104.39,
-        "now": 106.064,
+        "now": 106.06,
         "month_chg": 2.46,
         "since_chg": 1.6
       }
