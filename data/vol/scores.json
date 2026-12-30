@@ -1,8 +1,8 @@
 {
  "version": 1,
  "start_date": "2026-11-23",
- "as_of": "2026-12-28",
- "generated_utc": "2026-12-29T04:37:09Z",
+ "as_of": "2026-12-29",
+ "generated_utc": "2026-12-30T03:27:16Z",
  "source": "Yahoo Finance via yfinance, raw daily High and Low",
  "target": "ln(High / Low) of the next trading day",
  "tickers": [
@@ -34,160 +34,160 @@
  "dm_days": 250,
  "dm_alpha": 0.0125,
  "latest": {
-  "forecast_for_date": "2026-12-29",
-  "generated_utc": "2026-12-29T04:37:09Z",
+  "forecast_for_date": "2026-12-30",
+  "generated_utc": "2026-12-30T03:27:16Z",
   "rows": [
    {
     "ticker": "SPY",
     "model": "naive",
-    "median": 0.005832,
+    "median": 0.005522,
     "p10": 0.0,
-    "p90": 0.013006,
+    "p90": 0.01271,
     "status": "ok"
    },
    {
     "ticker": "SPY",
     "model": "roll22",
-    "median": 0.013094,
-    "p10": 0.007905,
-    "p90": 0.021075,
+    "median": 0.011846,
+    "p10": 0.006466,
+    "p90": 0.019852,
     "status": "ok"
    },
    {
     "ticker": "SPY",
     "model": "ewma",
-    "median": 0.012626,
-    "p10": 0.007919,
-    "p90": 0.020707,
+    "median": 0.012127,
+    "p10": 0.007415,
+    "p90": 0.020217,
     "status": "ok"
    },
    {
     "ticker": "SPY",
     "model": "har",
-    "median": 0.006985,
-    "p10": 0.002234,
-    "p90": 0.013934,
+    "median": 0.006614,
+    "p10": 0.001873,
+    "p90": 0.013572,
     "status": "ok"
    },
    {
     "ticker": "QQQ",
     "model": "naive",
-    "median": 0.010577,
-    "p10": 0.001553,
-    "p90": 0.019959,
-    "status": "ok"
-   },
-   {
-    "ticker": "QQQ",
-    "model": "roll22",
-    "median": 0.018154,
-    "p10": 0.011401,
-    "p90": 0.028072,
-    "status": "ok"
-   },
-   {
-    "ticker": "QQQ",
-    "model": "ewma",
-    "median": 0.018,
-    "p10": 0.011893,
-    "p90": 0.02777,
-    "status": "ok"
-   },
-   {
-    "ticker": "QQQ",
-    "model": "har",
-    "median": 0.011832,
-    "p10": 0.00612,
-    "p90": 0.021002,
-    "status": "ok"
-   },
-   {
-    "ticker": "ITA",
-    "model": "naive",
-    "median": 0.010287,
+    "median": 0.008854,
     "p10": 0.0,
-    "p90": 0.021963,
+    "p90": 0.018235,
+    "status": "ok"
+   },
+   {
+    "ticker": "QQQ",
+    "model": "roll22",
+    "median": 0.016552,
+    "p10": 0.009732,
+    "p90": 0.026491,
+    "status": "ok"
+   },
+   {
+    "ticker": "QQQ",
+    "model": "ewma",
+    "median": 0.017333,
+    "p10": 0.011069,
+    "p90": 0.027139,
+    "status": "ok"
+   },
+   {
+    "ticker": "QQQ",
+    "model": "har",
+    "median": 0.010726,
+    "p10": 0.005038,
+    "p90": 0.01992,
+    "status": "ok"
+   },
+   {
+    "ticker": "ITA",
+    "model": "naive",
+    "median": 0.012875,
+    "p10": 0.001878,
+    "p90": 0.02455,
     "status": "ok"
    },
    {
     "ticker": "ITA",
     "model": "roll22",
-    "median": 0.017033,
-    "p10": 0.009442,
-    "p90": 0.027427,
+    "median": 0.015935,
+    "p10": 0.008356,
+    "p90": 0.026341,
     "status": "ok"
    },
    {
     "ticker": "ITA",
     "model": "ewma",
-    "median": 0.017603,
-    "p10": 0.010328,
-    "p90": 0.028447,
+    "median": 0.017201,
+    "p10": 0.009979,
+    "p90": 0.028098,
     "status": "ok"
    },
    {
     "ticker": "ITA",
     "model": "har",
-    "median": 0.013092,
-    "p10": 0.005971,
-    "p90": 0.023868,
+    "median": 0.012793,
+    "p10": 0.005702,
+    "p90": 0.023599,
     "status": "ok"
    },
    {
     "ticker": "XLE",
     "model": "naive",
-    "median": 0.006147,
-    "p10": 0.0,
-    "p90": 0.017306,
+    "median": 0.010807,
+    "p10": 0.000953,
+    "p90": 0.021865,
     "status": "ok"
    },
    {
     "ticker": "XLE",
     "model": "roll22",
-    "median": 0.013778,
-    "p10": 0.007067,
-    "p90": 0.025317,
+    "median": 0.01299,
+    "p10": 0.006326,
+    "p90": 0.024575,
     "status": "ok"
    },
    {
     "ticker": "XLE",
     "model": "ewma",
-    "median": 0.014977,
-    "p10": 0.008708,
-    "p90": 0.026529,
+    "median": 0.014643,
+    "p10": 0.008377,
+    "p90": 0.026199,
     "status": "ok"
    },
    {
     "ticker": "XLE",
     "model": "har",
-    "median": 0.010611,
-    "p10": 0.004411,
-    "p90": 0.021157,
+    "median": 0.011196,
+    "p10": 0.00497,
+    "p90": 0.021716,
     "status": "ok"
    }
   ]
  },
  "counts": {
   "SPY": {
-   "graded": 21,
+   "graded": 22,
    "late": 3,
    "void": 0,
    "pending": 1
   },
   "QQQ": {
-   "graded": 21,
+   "graded": 22,
    "late": 3,
    "void": 0,
    "pending": 1
   },
   "ITA": {
-   "graded": 21,
+   "graded": 22,
    "late": 3,
    "void": 0,
    "pending": 1
   },
   "XLE": {
-   "graded": 21,
+   "graded": 22,
    "late": 3,
    "void": 0,
    "pending": 1
@@ -197,358 +197,358 @@
   "SPY": {
    "naive": {
     "since_start": {
-     "n": 21,
-     "mae": 0.007874,
-     "pinball10": 0.00274,
-     "pinball90": 0.001944,
-     "coverage": 0.619048
+     "n": 22,
+     "mae": 0.007527,
+     "pinball10": 0.002641,
+     "pinball90": 0.001889,
+     "coverage": 0.636364
     },
     "rolling60": {
-     "n": 21,
-     "mae": 0.007874,
-     "pinball10": 0.00274,
-     "pinball90": 0.001944,
-     "coverage": 0.619048
+     "n": 22,
+     "mae": 0.007527,
+     "pinball10": 0.002641,
+     "pinball90": 0.001889,
+     "coverage": 0.636364
     }
    },
    "roll22": {
     "since_start": {
-     "n": 21,
-     "mae": 0.006461,
-     "pinball10": 0.001647,
-     "pinball90": 0.001804,
-     "coverage": 0.52381
+     "n": 22,
+     "mae": 0.006508,
+     "pinball10": 0.001667,
+     "pinball90": 0.001792,
+     "coverage": 0.5
     },
     "rolling60": {
-     "n": 21,
-     "mae": 0.006461,
-     "pinball10": 0.001647,
-     "pinball90": 0.001804,
-     "coverage": 0.52381
+     "n": 22,
+     "mae": 0.006508,
+     "pinball10": 0.001667,
+     "pinball90": 0.001792,
+     "coverage": 0.5
     }
    },
    "ewma": {
     "since_start": {
-     "n": 21,
-     "mae": 0.005972,
-     "pinball10": 0.001219,
-     "pinball90": 0.001775,
-     "coverage": 0.619048
+     "n": 22,
+     "mae": 0.00602,
+     "pinball10": 0.001259,
+     "pinball90": 0.001763,
+     "coverage": 0.590909
     },
     "rolling60": {
-     "n": 21,
-     "mae": 0.005972,
-     "pinball10": 0.001219,
-     "pinball90": 0.001775,
-     "coverage": 0.619048
+     "n": 22,
+     "mae": 0.00602,
+     "pinball10": 0.001259,
+     "pinball90": 0.001763,
+     "coverage": 0.590909
     }
    },
    "har": {
     "since_start": {
-     "n": 21,
-     "mae": 0.006447,
-     "pinball10": 0.001689,
-     "pinball90": 0.001825,
-     "coverage": 0.47619
+     "n": 22,
+     "mae": 0.006218,
+     "pinball10": 0.001627,
+     "pinball90": 0.00178,
+     "coverage": 0.5
     },
     "rolling60": {
-     "n": 21,
-     "mae": 0.006447,
-     "pinball10": 0.001689,
-     "pinball90": 0.001825,
-     "coverage": 0.47619
+     "n": 22,
+     "mae": 0.006218,
+     "pinball10": 0.001627,
+     "pinball90": 0.00178,
+     "coverage": 0.5
     }
    }
   },
   "QQQ": {
    "naive": {
     "since_start": {
-     "n": 21,
-     "mae": 0.009244,
-     "pinball10": 0.003094,
-     "pinball90": 0.001947,
-     "coverage": 0.666667
+     "n": 22,
+     "mae": 0.008899,
+     "pinball10": 0.002987,
+     "pinball90": 0.001909,
+     "coverage": 0.681818
     },
     "rolling60": {
-     "n": 21,
-     "mae": 0.009244,
-     "pinball10": 0.003094,
-     "pinball90": 0.001947,
-     "coverage": 0.666667
+     "n": 22,
+     "mae": 0.008899,
+     "pinball10": 0.002987,
+     "pinball90": 0.001909,
+     "coverage": 0.681818
     }
    },
    "roll22": {
     "since_start": {
-     "n": 21,
-     "mae": 0.007595,
-     "pinball10": 0.002117,
-     "pinball90": 0.002131,
-     "coverage": 0.52381
+     "n": 22,
+     "mae": 0.00767,
+     "pinball10": 0.002123,
+     "pinball90": 0.002121,
+     "coverage": 0.5
     },
     "rolling60": {
-     "n": 21,
-     "mae": 0.007595,
-     "pinball10": 0.002117,
-     "pinball90": 0.002131,
-     "coverage": 0.52381
+     "n": 22,
+     "mae": 0.00767,
+     "pinball10": 0.002123,
+     "pinball90": 0.002121,
+     "coverage": 0.5
     }
    },
    "ewma": {
     "since_start": {
-     "n": 21,
-     "mae": 0.006906,
-     "pinball10": 0.001682,
-     "pinball90": 0.002118,
-     "coverage": 0.571429
+     "n": 22,
+     "mae": 0.007005,
+     "pinball10": 0.001727,
+     "pinball90": 0.002107,
+     "coverage": 0.545455
     },
     "rolling60": {
-     "n": 21,
-     "mae": 0.006906,
-     "pinball10": 0.001682,
-     "pinball90": 0.002118,
-     "coverage": 0.571429
+     "n": 22,
+     "mae": 0.007005,
+     "pinball10": 0.001727,
+     "pinball90": 0.002107,
+     "coverage": 0.545455
     }
    },
    "har": {
     "since_start": {
-     "n": 21,
-     "mae": 0.006618,
-     "pinball10": 0.001743,
-     "pinball90": 0.00198,
-     "coverage": 0.619048
+     "n": 22,
+     "mae": 0.00645,
+     "pinball10": 0.001676,
+     "pinball90": 0.001945,
+     "coverage": 0.636364
     },
     "rolling60": {
-     "n": 21,
-     "mae": 0.006618,
-     "pinball10": 0.001743,
-     "pinball90": 0.00198,
-     "coverage": 0.619048
+     "n": 22,
+     "mae": 0.00645,
+     "pinball10": 0.001676,
+     "pinball90": 0.001945,
+     "coverage": 0.636364
     }
    }
   },
   "ITA": {
    "naive": {
     "since_start": {
-     "n": 21,
-     "mae": 0.005756,
-     "pinball10": 0.002179,
-     "pinball90": 0.001734,
-     "coverage": 0.857143
+     "n": 22,
+     "mae": 0.005618,
+     "pinball10": 0.002139,
+     "pinball90": 0.001695,
+     "coverage": 0.863636
     },
     "rolling60": {
-     "n": 21,
-     "mae": 0.005756,
-     "pinball10": 0.002179,
-     "pinball90": 0.001734,
-     "coverage": 0.857143
+     "n": 22,
+     "mae": 0.005618,
+     "pinball10": 0.002139,
+     "pinball90": 0.001695,
+     "coverage": 0.863636
     }
    },
    "roll22": {
     "since_start": {
-     "n": 21,
-     "mae": 0.006012,
-     "pinball10": 0.000952,
-     "pinball90": 0.001569,
-     "coverage": 0.761905
+     "n": 22,
+     "mae": 0.005921,
+     "pinball10": 0.000925,
+     "pinball90": 0.001563,
+     "coverage": 0.772727
     },
     "rolling60": {
-     "n": 21,
-     "mae": 0.006012,
-     "pinball10": 0.000952,
-     "pinball90": 0.001569,
-     "coverage": 0.761905
+     "n": 22,
+     "mae": 0.005921,
+     "pinball10": 0.000925,
+     "pinball90": 0.001563,
+     "coverage": 0.772727
     }
    },
    "ewma": {
     "since_start": {
-     "n": 21,
-     "mae": 0.005185,
-     "pinball10": 0.000761,
-     "pinball90": 0.001574,
-     "coverage": 0.761905
+     "n": 22,
+     "mae": 0.005158,
+     "pinball10": 0.000738,
+     "pinball90": 0.001573,
+     "coverage": 0.772727
     },
     "rolling60": {
-     "n": 21,
-     "mae": 0.005185,
-     "pinball10": 0.000761,
-     "pinball90": 0.001574,
-     "coverage": 0.761905
+     "n": 22,
+     "mae": 0.005158,
+     "pinball10": 0.000738,
+     "pinball90": 0.001573,
+     "coverage": 0.772727
     }
    },
    "har": {
     "since_start": {
-     "n": 21,
-     "mae": 0.004751,
-     "pinball10": 0.001151,
-     "pinball90": 0.001479,
-     "coverage": 0.761905
+     "n": 22,
+     "mae": 0.004539,
+     "pinball10": 0.001131,
+     "pinball90": 0.001461,
+     "coverage": 0.772727
     },
     "rolling60": {
-     "n": 21,
-     "mae": 0.004751,
-     "pinball10": 0.001151,
-     "pinball90": 0.001479,
-     "coverage": 0.761905
+     "n": 22,
+     "mae": 0.004539,
+     "pinball10": 0.001131,
+     "pinball90": 0.001461,
+     "coverage": 0.772727
     }
    }
   },
   "XLE": {
    "naive": {
     "since_start": {
-     "n": 21,
-     "mae": 0.005483,
-     "pinball10": 0.001588,
-     "pinball90": 0.001178,
-     "coverage": 0.904762
+     "n": 22,
+     "mae": 0.00546,
+     "pinball10": 0.001567,
+     "pinball90": 0.001153,
+     "coverage": 0.909091
     },
     "rolling60": {
-     "n": 21,
-     "mae": 0.005483,
-     "pinball10": 0.001588,
-     "pinball90": 0.001178,
-     "coverage": 0.904762
+     "n": 22,
+     "mae": 0.00546,
+     "pinball10": 0.001567,
+     "pinball90": 0.001153,
+     "coverage": 0.909091
     }
    },
    "roll22": {
     "since_start": {
-     "n": 21,
-     "mae": 0.00465,
-     "pinball10": 0.001287,
-     "pinball90": 0.001442,
-     "coverage": 0.761905
+     "n": 22,
+     "mae": 0.004559,
+     "pinball10": 0.001247,
+     "pinball90": 0.001441,
+     "coverage": 0.772727
     },
     "rolling60": {
-     "n": 21,
-     "mae": 0.00465,
-     "pinball10": 0.001287,
-     "pinball90": 0.001442,
-     "coverage": 0.761905
+     "n": 22,
+     "mae": 0.004559,
+     "pinball10": 0.001247,
+     "pinball90": 0.001441,
+     "coverage": 0.772727
     }
    },
    "ewma": {
     "since_start": {
-     "n": 21,
-     "mae": 0.004285,
-     "pinball10": 0.001117,
-     "pinball90": 0.001408,
-     "coverage": 0.761905
+     "n": 22,
+     "mae": 0.004265,
+     "pinball10": 0.001078,
+     "pinball90": 0.001414,
+     "coverage": 0.772727
     },
     "rolling60": {
-     "n": 21,
-     "mae": 0.004285,
-     "pinball10": 0.001117,
-     "pinball90": 0.001408,
-     "coverage": 0.761905
+     "n": 22,
+     "mae": 0.004265,
+     "pinball10": 0.001078,
+     "pinball90": 0.001414,
+     "coverage": 0.772727
     }
    },
    "har": {
     "since_start": {
-     "n": 21,
-     "mae": 0.004167,
-     "pinball10": 0.001071,
-     "pinball90": 0.001172,
-     "coverage": 0.761905
+     "n": 22,
+     "mae": 0.004002,
+     "pinball10": 0.001053,
+     "pinball90": 0.001164,
+     "coverage": 0.772727
     },
     "rolling60": {
-     "n": 21,
-     "mae": 0.004167,
-     "pinball10": 0.001071,
-     "pinball90": 0.001172,
-     "coverage": 0.761905
+     "n": 22,
+     "mae": 0.004002,
+     "pinball10": 0.001053,
+     "pinball90": 0.001164,
+     "coverage": 0.772727
     }
    }
   },
   "ALL": {
    "naive": {
     "since_start": {
-     "n": 84,
-     "mae": 0.007089,
-     "pinball10": 0.0024,
-     "pinball90": 0.001701,
-     "coverage": 0.761905
+     "n": 88,
+     "mae": 0.006876,
+     "pinball10": 0.002333,
+     "pinball90": 0.001662,
+     "coverage": 0.772727
     },
     "rolling60": {
-     "n": 84,
-     "mae": 0.007089,
-     "pinball10": 0.0024,
-     "pinball90": 0.001701,
-     "coverage": 0.761905
+     "n": 88,
+     "mae": 0.006876,
+     "pinball10": 0.002333,
+     "pinball90": 0.001662,
+     "coverage": 0.772727
     }
    },
    "roll22": {
     "since_start": {
-     "n": 84,
-     "mae": 0.00618,
-     "pinball10": 0.001501,
-     "pinball90": 0.001736,
-     "coverage": 0.642857
+     "n": 88,
+     "mae": 0.006165,
+     "pinball10": 0.00149,
+     "pinball90": 0.001729,
+     "coverage": 0.636364
     },
     "rolling60": {
-     "n": 84,
-     "mae": 0.00618,
-     "pinball10": 0.001501,
-     "pinball90": 0.001736,
-     "coverage": 0.642857
+     "n": 88,
+     "mae": 0.006165,
+     "pinball10": 0.00149,
+     "pinball90": 0.001729,
+     "coverage": 0.636364
     }
    },
    "ewma": {
     "since_start": {
-     "n": 84,
-     "mae": 0.005587,
-     "pinball10": 0.001195,
-     "pinball90": 0.001719,
-     "coverage": 0.678571
+     "n": 88,
+     "mae": 0.005612,
+     "pinball10": 0.0012,
+     "pinball90": 0.001714,
+     "coverage": 0.670455
     },
     "rolling60": {
-     "n": 84,
-     "mae": 0.005587,
-     "pinball10": 0.001195,
-     "pinball90": 0.001719,
-     "coverage": 0.678571
+     "n": 88,
+     "mae": 0.005612,
+     "pinball10": 0.0012,
+     "pinball90": 0.001714,
+     "coverage": 0.670455
     }
    },
    "har": {
     "since_start": {
-     "n": 84,
-     "mae": 0.005496,
-     "pinball10": 0.001413,
-     "pinball90": 0.001614,
-     "coverage": 0.654762
+     "n": 88,
+     "mae": 0.005302,
+     "pinball10": 0.001372,
+     "pinball90": 0.001588,
+     "coverage": 0.670455
     },
     "rolling60": {
-     "n": 84,
-     "mae": 0.005496,
-     "pinball10": 0.001413,
-     "pinball90": 0.001614,
-     "coverage": 0.654762
+     "n": 88,
+     "mae": 0.005302,
+     "pinball10": 0.001372,
+     "pinball90": 0.001588,
+     "coverage": 0.670455
     }
    }
   }
  },
  "calibration": {
   "naive": {
-   "n": 84,
-   "at_or_below_p10": 0.166667,
-   "at_or_below_median": 0.52381,
-   "at_or_below_p90": 0.928571
+   "n": 88,
+   "at_or_below_p10": 0.159091,
+   "at_or_below_median": 0.522727,
+   "at_or_below_p90": 0.931818
   },
   "roll22": {
-   "n": 84,
-   "at_or_below_p10": 0.297619,
-   "at_or_below_median": 0.702381,
-   "at_or_below_p90": 0.940476
+   "n": 88,
+   "at_or_below_p10": 0.306818,
+   "at_or_below_median": 0.715909,
+   "at_or_below_p90": 0.943182
   },
   "ewma": {
-   "n": 84,
-   "at_or_below_p10": 0.261905,
-   "at_or_below_median": 0.607143,
-   "at_or_below_p90": 0.940476
+   "n": 88,
+   "at_or_below_p10": 0.272727,
+   "at_or_below_median": 0.625,
+   "at_or_below_p90": 0.943182
   },
   "har": {
-   "n": 84,
-   "at_or_below_p10": 0.27381,
-   "at_or_below_median": 0.571429,
-   "at_or_below_p90": 0.928571
+   "n": 88,
+   "at_or_below_p10": 0.261364,
+   "at_or_below_median": 0.579545,
+   "at_or_below_p90": 0.931818
   }
  },
  "dm_test": {
